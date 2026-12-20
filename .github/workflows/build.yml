@@ -15,11 +15,7 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-      # 3 of the 1533 unit tests fail in this container (CacheClearSettingTest default,
-      # two TdDataSourceTest window cases). Kept non-blocking so the APK still builds and
-      # the failures stay visible in the log instead of being hidden.
-      - name: Unit tests (non-blocking)
-        continue-on-error: true
+      - name: Unit tests
         run: ./gradlew --no-daemon testDebugUnitTest
       - name: Assemble debug APK
         run: ./gradlew --no-daemon assembleDebug

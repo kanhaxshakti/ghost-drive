@@ -9,7 +9,7 @@ package com.ghostsensei.drive.core
 object CacheClearSetting {
     const val MIN_SEC = 10
     const val MAX_SEC = 86_400          // 24 hours
-    const val DEFAULT_SEC = 30
+    const val DEFAULT_SEC = 60          // default stays 1 minute (v2.9.46 ask)
 
     /** One-tap choices shown above the custom entry. */
     val PRESETS_SEC = listOf(30, 60, 300, 600, 1800, 3600)

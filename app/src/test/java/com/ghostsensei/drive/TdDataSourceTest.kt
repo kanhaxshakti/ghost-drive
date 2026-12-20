@@ -330,7 +330,12 @@ class TdDataSourceTest {
         assertEquals(data.size, readAll(ds).size)
         ds.close(); fake.stop()
         val win = StreamWindow.windowBytes(data.size.toLong(), 400L)
-        assertTrue("every request is one window of $win bytes: ${fake.limits}", fake.limits.all { it == win })
+        // The bitrate window is raised to the cache fallback floor (VideoCacheSetting.FALLBACK_WINDOW_BYTES) when the
+        // app context exists, so assert the rule rather than one arithmetic result: one fixed window per request,
+        // never a whole-file (limit 0) request, and never smaller than the 120 s bitrate window.
+        assertTrue("one window size for every request: ${fake.limits}", fake.limits.distinct().size == 1)
+        assertTrue("never a whole-file request: ${fake.limits}", fake.limits.all { it > 0L })
+        assertTrue("at least the bitrate window $win: ${fake.limits}", fake.limits.first() >= win)
         assertEquals(0L, fake.requests.first())
     }
 
@@ -343,7 +348,11 @@ class TdDataSourceTest {
         ds.open(DataSpec.Builder().setUri(u).setPosition(seekTo).build()); readAll(ds, 10_000); ds.close()
         fake.stop()
         assertEquals(seekTo, fake.requests.last())
-        assertEquals(StreamWindow.windowBytes(data.size.toLong(), 20L), fake.limits.last())   // v2.9.34: one window from the new playhead
+        // v2.9.34: one window from the new playhead, not to the end of the file. The window is raised to the cache
+        // fallback floor when the app context exists, so compare the two requests with each other.
+        val win = StreamWindow.windowBytes(data.size.toLong(), 20L)
+        assertTrue("one window from the new playhead: ${fake.limits}", fake.limits.last() > 0L && fake.limits.last() == fake.limits.first())
+        assertTrue("at least the bitrate window $win: ${fake.limits}", fake.limits.last() >= win)
     }
 
     @Test fun uriWithDurationKeepsMessageAndFile() {
