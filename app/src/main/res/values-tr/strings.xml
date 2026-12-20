@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ghost Drive</string>
+    <string name="login_tagline">Telegram Kayıtlı Mesajlar artık sınırsız* bulut depolama alanınız</string>
+    <string name="login_connecting">Telegram\'a bağlanılıyor…</string>
+    <string name="login_logging_out">Çıkış yapılıyor…</string>
+    <string name="login_step1_title">Adım 1 · API ID ve API Hash</string>
+    <string name="login_step1_help">Tek seferlik kurulum:\n1. my.telegram.org\'u açmak için aşağıdaki düğmeye dokunun\n2. Telegram telefon numaranızı (ülke koduyla) ve Telegram uygulamanıza gönderilen kodu girin\n3. \"API development tools\" seçeneğine dokunun\n4. App title: GhostDrive · Short name: ghostdrive · Platform: Android → Create application\n5. \"App api_id\" ve \"App api_hash\" değerlerini kopyalayıp buraya yapıştırın</string>
+    <string name="login_open_my_tg">my.telegram.org\'u aç</string>
+    <string name="login_keys_note">Anahtarlarınız şifrelenmiş olarak yalnızca bu telefonda kalır. Asla kimseyle paylaşmayın.</string>
+    <string name="login_continue">Devam</string>
+    <string name="login_step2_title">Adım 2 · Telegram Telefon Numarası</string>
+    <string name="login_step2_help">Telegram telefon numaranızı ülke koduyla girin.</string>
+    <string name="login_send_code">Kod Gönder</string>
+    <string name="login_step3_title">Adım 3 · Doğrulama Kodu</string>
+    <string name="login_otp_via_app">Giriş kodu SMS ile değil, Telegram uygulamanıza (\"Telegram\" sohbetine) gönderildi.</string>
+    <string name="login_otp_via_sms">Giriş kodu SMS ile %1$s numarasına gönderildi.</string>
+    <string name="login_change_number">Numarayı değiştir</string>
+    <string name="login_verify">Doğrula</string>
+    <string name="login_2fa_title">İki Adımlı Doğrulama</string>
+    <string name="login_2fa_help">Telegram iki adımlı doğrulama şifrenizi girin.</string>
+    <string name="login_btn">Giriş Yap</string>
+    <string name="login_change_keys">API ID / Hash\'i değiştir</string>
+    <string name="login_no_account_title">Hesap Bulunamadı</string>
+    <string name="login_no_account_body">Bu numaraya ait bir Telegram hesabı yok. Lütfen önce resmi Telegram uygulamasından kaydolun.</string>
+
+    <string name="search_in_drive">Drive\'da ara</string>
+    <string name="tab_home">Ana Sayfa</string>
+    <string name="tab_starred">Yıldızlı</string>
+    <string name="tab_photos">Fotoğraflar</string>
+    <string name="tab_files">Dosyalar</string>
+    <string name="fab_new">Yeni</string>
+    <string name="recent_title">Son Kullanılanlar</string>
+    <string name="my_drive">Drive\'ım</string>
+    <string name="storage_used_unlimited">Kullanılan: %1$s · Neredeyse sınırsız*</string>
+    <string name="storage_limit_note">Depolama Telegram\'dadır ve Telegram sabit bir sınır belirtmez; Telegram\'ın kuralları geçerlidir. Dosya başına en fazla 2 GB (Telegram Premium: 4 GB).</string>
+    <string name="storage_files_sub">%1$d dosya · Telegram Kayıtlı Mesajlar</string>
+    <string name="sync_running">Kayıtlı Mesajlar eşitleniyor… %1$d dosya</string>
+    <string name="sync_error">Eşitleme hatası: %1$s</string>
+    <string name="retry">Tekrar dene</string>
+
+    <string name="empty_home_title">Drive Boş</string>
+    <string name="empty_home_sub">Dosya yüklemek için + Yeni\'ye dokunun.\nTelegram Kayıtlı Mesajlar\'daki dosyalar burada otomatik olarak görünür.</string>
+    <string name="empty_starred_title">Yıldızlı Öğe Yok</string>
+    <string name="empty_starred_sub">Yıldızlamak için herhangi bir dosya veya klasördeki ⋮ menüsünü kullanın</string>
+    <string name="empty_photos_title">Fotoğraf veya Video Yok</string>
+    <string name="empty_photos_sub">Kayıtlı Mesajlar\'daki fotoğraf ve videolar burada görünecek</string>
+    <string name="empty_folder_title">Klasör Boş</string>
+    <string name="empty_folder_sub">Dosya yüklemek veya klasör oluşturmak için + Yeni\'ye dokunun</string>
+    <string name="empty_search_title">Drive\'da ara</string>
+    <string name="empty_search_sub">Dosya adı veya açıklama yazın</string>
+    <string name="empty_no_results">Sonuç bulunamadı</string>
+
+    <string name="sort_date">Önce en yeni</string>
+    <string name="sort_name">Ad</string>
+    <string name="sort_size">Önce en büyük</string>
+    <string name="sort_my_order">Benim sıralamam</string>
+    <string name="filter_all">Tümü</string>
+    <string name="filter_photos">Fotoğraflar</string>
+    <string name="filter_videos">Videolar</string>
+    <string name="filter_docs">Belgeler</string>
+    <string name="filter_audio">Ses</string>
+    <string name="filter_apps">APK\'lar</string>
+    <string name="filter_other">Diğer</string>
+
+    <string name="action_open">Uygulamada aç</string>
+    <string name="action_share">Paylaş</string>
+    <string name="action_download">Galeriye / Telefona indir</string>
+    <string name="action_star_add">Yıldızlılara ekle</string>
+    <string name="action_star_remove">Yıldızı kaldır</string>
+    <string name="action_rename">Yeniden adlandır</string>
+    <string name="action_move">Taşı</string>
+    <string name="action_move_up">Yukarı taşı</string>
+    <string name="action_move_down">Aşağı taşı</string>
+    <string name="action_details">Ayrıntılar</string>
+    <string name="action_delete">Sil</string>
+
+    <string name="settings_title">Ayarlar</string>
+    <string name="settings_language">Dil</string>
+    <string name="lang_hinglish">Hinglish</string>
+    <string name="lang_english">English</string>
+    <string name="lang_hindi">हिंदी (Hindi)</string>
+    <string name="settings_theme">Tema</string>
+    <string name="theme_system">Sistem</string>
+    <string name="theme_light">Açık</string>
+    <string name="theme_dark">Koyu</string>
+    <string name="settings_stream_cache">Akış ve Önbellek</string>
+    <string name="settings_cache_status">Önbellek: %1$s · Temizle</string>
+    <string name="settings_cache_cap">Akış önbelleği sınırı: %1$d MB</string>
+    <string name="settings_auto_backup">Kamera otomatik yedekleme</string>
+    <string name="settings_auto_backup_title">Yeni kamera fotoğraflarını ve videolarını otomatik yükle</string>
+    <string name="settings_auto_backup_sub">DCIM/Camera\'daki yeni öğeler \"Camera Backup\" klasörüne yedeklenir</string>
+    <string name="settings_wifi_only">Yalnızca Wi-Fi</string>
+    <string name="settings_ai_section">Ghost AI (cihaz üzerinde)</string>
+    <string name="settings_ai_url_label">Yapay zeka modeli doğrudan URL (.task)</string>
+    <string name="settings_how_it_works">Nasıl çalışır</string>
+    <string name="settings_how_it_works_body">• Tüm dosyalar, Telegram\'ın sınırsız* bulutundaki Kayıtlı Mesajlar\'ınızda durur (*Telegram sınırları geçerlidir).\n• Videolar ve sesler, tam indirmeyi beklemeden YouTube gibi anında oynatılır.\n• Geçici akış önbelleği sınırlıdır ve otomatik temizlenir, böylece depolama alanınız asla dolmaz.\n• Klasörler, özel sıralama, oynatma listeleri, yer işaretleri ve yıldızlar \"ghostdrive-index\" içinde saklanır.\n• Çevrimdışı yapay zeka asistanı tamamen cihazda çalışır — hiçbir veri telefonunuzdan çıkmaz.</string>
+    <string name="settings_logout">Çıkış Yap</string>
+
+    <string name="ai_title">Ghost AI (Çevrimdışı Asistan)</string>
+    <string name="ai_download_prompt">Yapay zeka modelini indir (~550 MB)</string>
+    <string name="ai_download_desc">Ghost AI tamamen çevrimdışı olarak telefonunuzda çalışır. İndirme kaldığı yerden devam edebilir.</string>
+    <string name="ai_ask_hint">Drive\'ınız veya uygulamanın kullanımı hakkında sorun…</string>
+
+    <!-- v2.3 video quality -->
+    <string name="rend_phase_download">Orijinal alınıyor</string>
+    <string name="rend_err_login">Telegram\'a giriş yapılmamış</string>
+    <string name="rend_err_gone">Video bulunamadı</string>
+    <string name="rend_err_read">Video okunamadı</string>
+    <string name="action_edit">Düzenle</string>
+    <string name="ai_writing">Yapay zeka yazıyor…</string>
+    <string name="ai_done">Ghost AI yanıtladı</string>
+    <string name="ai_no_answer">Yanıt alınamadı — lütfen tekrar sorun.</string>
+    <string name="edit_phase_waiting">Düzenleme hazırlanıyor</string>
+    <string name="edit_phase_editing">Düzenleniyor</string>
+    <string name="edit_phase_model">Model indiriliyor</string>
+    <string name="edit_done_title">Düzenleme tamamlandı ✓</string>
+    <string name="edit_done_text">%1$s yükleniyor (orijinal korundu)</string>
+    <string name="edit_failed_title">Düzenleme başarısız</string>
+    <string name="ai_new_chat">Yeni sohbet</string>
+    <string name="ai_history">Sohbet geçmişi</string>
+    <string name="ai_rename_chat">Yeniden adlandır</string>
+    <string name="ai_delete_chat">Sohbeti sil</string>
+    <string name="ai_model_fast">Light (1,6 GB, her telefon için)</string>
+    <string name="ai_model_better">Smart (3,1 GB, 6 GB+ RAM, fotoğrafları görür)</string>
+    <string name="ai_confirm">Evet, yap</string>
+    <string name="settings_ai_fast_url">Light model URL\'si (boş = yerleşik)</string>
+    <string name="settings_ai_better_url">Smart model URL\'si (boş = yerleşik)</string>
+    <string name="editor_title_photo">Fotoğrafı düzenle</string>
+    <string name="editor_title_video">Videoyu düzenle</string>
+    <string name="editor_save">Yeni dosya olarak kaydet</string>
+    <string name="editor_saving">Kaydediliyor…</string>
+    <string name="editor_queued">Arka planda başlatıldı — Aktarımlar\'a bakın</string>
+    <string name="ai_more">Daha fazla</string>
+    <string name="ai_show_all">Tümünü göster</string>
+    <string name="tamper_title">Bu, Ghost Drive\'ın resmi sürümü değil</string>
+    <string name="tamper_body">Bu kopya başka biri tarafından değiştirilmiş veya yeniden imzalanmış. Resmi uygulamayı Cloud Ghost Instagram sayfasından (@offical_ghost_drive) yükleyin. Verileriniz güvende.</string>
+    <string name="tamper_close">Kapat</string>
+
+    <string name="settings_search">Ayarlarda ara</string>
+    <string name="set_sec_account">Hesap</string>
+    <string name="set_sec_appearance">Görünüm</string>
+    <string name="set_sec_language">Dil</string>
+    <string name="set_sec_ai">Ghost AI</string>
+    <string name="set_sec_player">Ghost Player</string>
+    <string name="set_sec_editing">Düzenleme</string>
+    <string name="set_sec_uploads">Yüklemeler ve indirmeler</string>
+    <string name="set_sec_storage">Depolama ve önbellek</string>
+    <string name="set_sec_notifications">Bildirimler</string>
+    <string name="set_sec_privacy">Gizlilik ve uygulama kilidi</string>
+    <string name="set_sec_about">Hakkında</string>
+    <string name="set_app_language">Uygulama dili</string>
+    <string name="set_no_results">Eşleşen ayar yok</string>
+    <string name="set_app_locked">Ghost Drive kilitli</string>
+    <string name="set_unlock">Kilidi aç</string>
+    <string name="set_wrong_pin">Yanlış PIN</string>
+    <string name="set_lang_international">Uluslararası</string>
+
+    <!-- v2.7.3 Show in Telegram -->
+    <string name="action_show_in_telegram">Telegram\'da göster</string>
+    <string name="action_private_link">Bağlantıyı paylaş</string>
+    <string name="tg_show_not_installed">Telegram uygulaması yüklü değil</string>
+    <string name="tg_show_chat_only">Kayıtlı Mesajlar açıldı (bu dosyaya doğrudan gidilemedi)</string>
+    <string name="tg_show_still_uploading">Bu dosya hâlâ yükleniyor, Kayıtlı Mesajlar açıldı</string>
+    <string name="tg_show_not_ready">Telegram hâlâ bağlanıyor, birazdan tekrar deneyin</string>
+</resources>

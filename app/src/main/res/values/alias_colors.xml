@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v2.9.49: preset launcher-identity icon backgrounds -->
+<resources>
+    <color name="alias_notes_bg">#F9A825</color>
+    <color name="alias_calculator_bg">#546E7A</color>
+    <color name="alias_files_bg">#00897B</color>
+</resources>

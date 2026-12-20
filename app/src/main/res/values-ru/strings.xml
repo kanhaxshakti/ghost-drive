@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ghost Drive</string>
+    <string name="login_tagline">Избранное Telegram как безлимитное* облачное хранилище</string>
+    <string name="login_connecting">Подключение к Telegram…</string>
+    <string name="login_logging_out">Выход…</string>
+    <string name="login_step1_title">Шаг 1 · API ID и API Hash</string>
+    <string name="login_step1_help">Разовая настройка:\n1. Нажмите кнопку ниже, чтобы открыть my.telegram.org\n2. Введите номер телефона Telegram (с кодом страны) и код, который придёт в приложение Telegram\n3. Нажмите «API development tools»\n4. App title: GhostDrive · Short name: ghostdrive · Platform: Android → Create application\n5. Скопируйте «App api_id» и «App api_hash» и вставьте их сюда</string>
+    <string name="login_open_my_tg">Открыть my.telegram.org</string>
+    <string name="login_keys_note">Ключи хранятся в зашифрованном виде только на этом телефоне. Никому их не сообщайте.</string>
+    <string name="login_continue">Продолжить</string>
+    <string name="login_step2_title">Шаг 2 · Номер телефона Telegram</string>
+    <string name="login_step2_help">Введите номер телефона Telegram с кодом страны.</string>
+    <string name="login_send_code">Отправить код</string>
+    <string name="login_step3_title">Шаг 3 · Код подтверждения</string>
+    <string name="login_otp_via_app">Код для входа отправлен в приложение Telegram (в чат «Telegram»), а не по SMS.</string>
+    <string name="login_otp_via_sms">Код для входа отправлен по SMS на номер %1$s.</string>
+    <string name="login_change_number">Изменить номер</string>
+    <string name="login_verify">Подтвердить</string>
+    <string name="login_2fa_title">Двухэтапная аутентификация</string>
+    <string name="login_2fa_help">Введите пароль двухэтапной аутентификации Telegram.</string>
+    <string name="login_btn">Войти</string>
+    <string name="login_change_keys">Изменить API ID / Hash</string>
+    <string name="login_no_account_title">Аккаунт не найден</string>
+    <string name="login_no_account_body">Для этого номера нет аккаунта Telegram. Сначала зарегистрируйтесь в официальном приложении Telegram.</string>
+
+    <string name="search_in_drive">Поиск в Drive</string>
+    <string name="tab_home">Главная</string>
+    <string name="tab_starred">Помеченные</string>
+    <string name="tab_photos">Фото</string>
+    <string name="tab_files">Файлы</string>
+    <string name="fab_new">Создать</string>
+    <string name="recent_title">Недавние</string>
+    <string name="my_drive">Мой диск</string>
+    <string name="storage_used_unlimited">Занято: %1$s · Почти безлимитно*</string>
+    <string name="storage_limit_note">Файлы хранятся в Telegram, который не указывает фиксированного лимита; действуют правила Telegram. Максимум 2 ГБ на файл (Telegram Premium: 4 ГБ).</string>
+    <string name="storage_files_sub">Файлов: %1$d · Избранное Telegram</string>
+    <string name="sync_running">Синхронизация Избранного… файлов: %1$d</string>
+    <string name="sync_error">Ошибка синхронизации: %1$s</string>
+    <string name="retry">Повторить</string>
+
+    <string name="empty_home_title">Диск пуст</string>
+    <string name="empty_home_sub">Нажмите «+ Создать», чтобы загрузить файлы.\nФайлы из Избранного в Telegram появятся здесь автоматически.</string>
+    <string name="empty_starred_title">Нет помеченных объектов</string>
+    <string name="empty_starred_sub">Чтобы пометить файл или папку, откройте меню ⋮</string>
+    <string name="empty_photos_title">Нет фото и видео</string>
+    <string name="empty_photos_sub">Здесь появятся фото и видео из Избранного</string>
+    <string name="empty_folder_title">Папка пуста</string>
+    <string name="empty_folder_sub">Нажмите «+ Создать», чтобы загрузить файлы или создать папку</string>
+    <string name="empty_search_title">Поиск в Drive</string>
+    <string name="empty_search_sub">Введите имя файла или подпись</string>
+    <string name="empty_no_results">Ничего не найдено</string>
+
+    <string name="sort_date">Сначала новые</string>
+    <string name="sort_name">Название</string>
+    <string name="sort_size">Сначала большие</string>
+    <string name="sort_my_order">Мой порядок</string>
+    <string name="filter_all">Все</string>
+    <string name="filter_photos">Фото</string>
+    <string name="filter_videos">Видео</string>
+    <string name="filter_docs">Документы</string>
+    <string name="filter_audio">Аудио</string>
+    <string name="filter_apps">APK</string>
+    <string name="filter_other">Другое</string>
+
+    <string name="action_open">Открыть в приложении</string>
+    <string name="action_share">Поделиться</string>
+    <string name="action_download">Скачать в галерею / на телефон</string>
+    <string name="action_star_add">Пометить</string>
+    <string name="action_star_remove">Снять пометку</string>
+    <string name="action_rename">Переименовать</string>
+    <string name="action_move">Переместить</string>
+    <string name="action_move_up">Переместить вверх</string>
+    <string name="action_move_down">Переместить вниз</string>
+    <string name="action_details">Сведения</string>
+    <string name="action_delete">Удалить</string>
+
+    <string name="settings_title">Настройки</string>
+    <string name="settings_language">Язык</string>
+    <string name="lang_hinglish">Hinglish</string>
+    <string name="lang_english">English</string>
+    <string name="lang_hindi">हिंदी (Hindi)</string>
+    <string name="settings_theme">Тема</string>
+    <string name="theme_system">Системная</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_dark">Тёмная</string>
+    <string name="settings_stream_cache">Стриминг и кеш</string>
+    <string name="settings_cache_status">Кеш: %1$s · Очистить</string>
+    <string name="settings_cache_cap">Лимит кеша стриминга: %1$d МБ</string>
+    <string name="settings_auto_backup">Автозагрузка с камеры</string>
+    <string name="settings_auto_backup_title">Автоматически загружать новые фото и видео с камеры</string>
+    <string name="settings_auto_backup_sub">Новые файлы из DCIM/Camera сохраняются в папку «Camera Backup»</string>
+    <string name="settings_wifi_only">Только по Wi-Fi</string>
+    <string name="settings_ai_section">Ghost AI (на устройстве)</string>
+    <string name="settings_ai_url_label">Прямая ссылка на модель ИИ (.task)</string>
+    <string name="settings_how_it_works">Как это работает</string>
+    <string name="settings_how_it_works_body">• Все файлы хранятся в вашем Избранном в безлимитном* облаке Telegram (*действуют ограничения Telegram).\n• Видео и аудио воспроизводятся сразу, как на YouTube, без ожидания полной загрузки.\n• Временный кеш стриминга ограничен и очищается автоматически, поэтому память никогда не переполнится.\n• Папки, свой порядок, плейлисты, закладки и пометки сохраняются в «ghostdrive-index».\n• Офлайн-ассистент ИИ работает полностью на устройстве — данные никогда не покидают ваш телефон.</string>
+    <string name="settings_logout">Выйти</string>
+
+    <string name="ai_title">Ghost AI (офлайн-ассистент)</string>
+    <string name="ai_download_prompt">Скачать модель ИИ (~550 МБ)</string>
+    <string name="ai_download_desc">Ghost AI работает полностью офлайн на вашем телефоне. Загрузку можно продолжить.</string>
+    <string name="ai_ask_hint">Спросите о своём диске или о работе приложения…</string>
+
+    <!-- v2.3 video quality -->
+    <string name="rend_phase_download">Получение оригинала</string>
+    <string name="rend_err_login">Вы не вошли в Telegram</string>
+    <string name="rend_err_gone">Видео не найдено</string>
+    <string name="rend_err_read">Не удалось прочитать видео</string>
+    <string name="action_edit">Изменить</string>
+    <string name="ai_writing">ИИ пишет…</string>
+    <string name="ai_done">Ghost AI ответил</string>
+    <string name="ai_no_answer">Ответ не получен — спросите ещё раз.</string>
+    <string name="edit_phase_waiting">Подготовка к обработке</string>
+    <string name="edit_phase_editing">Обработка</string>
+    <string name="edit_phase_model">Загрузка модели</string>
+    <string name="edit_done_title">Готово ✓</string>
+    <string name="edit_done_text">%1$s загружается (оригинал сохранён)</string>
+    <string name="edit_failed_title">Не удалось обработать</string>
+    <string name="ai_new_chat">Новый чат</string>
+    <string name="ai_history">История чатов</string>
+    <string name="ai_rename_chat">Переименовать</string>
+    <string name="ai_delete_chat">Удалить чат</string>
+    <string name="ai_model_fast">Light (1,6 ГБ, для любого телефона)</string>
+    <string name="ai_model_better">Smart (3,1 ГБ, от 6 ГБ RAM, понимает фото)</string>
+    <string name="ai_confirm">Да, выполнить</string>
+    <string name="settings_ai_fast_url">Ссылка на модель Light (пусто = встроенная)</string>
+    <string name="settings_ai_better_url">Ссылка на модель Smart (пусто = встроенная)</string>
+    <string name="editor_title_photo">Редактировать фото</string>
+    <string name="editor_title_video">Редактировать видео</string>
+    <string name="editor_save">Сохранить как новый файл</string>
+    <string name="editor_saving">Сохранение…</string>
+    <string name="editor_queued">Запущено в фоне — см. «Передачи»</string>
+    <string name="ai_more">Ещё</string>
+    <string name="ai_show_all">Показать все</string>
+    <string name="tamper_title">Это не официальная версия Ghost Drive</string>
+    <string name="tamper_body">Эта копия была изменена или переподписана кем-то другим. Установите официальное приложение со страницы Cloud Ghost в Instagram (@offical_ghost_drive). Ваши данные в безопасности.</string>
+    <string name="tamper_close">Закрыть</string>
+
+    <string name="settings_search">Поиск по настройкам</string>
+    <string name="set_sec_account">Аккаунт</string>
+    <string name="set_sec_appearance">Оформление</string>
+    <string name="set_sec_language">Язык</string>
+    <string name="set_sec_ai">Ghost AI</string>
+    <string name="set_sec_player">Ghost Player</string>
+    <string name="set_sec_editing">Редактирование</string>
+    <string name="set_sec_uploads">Загрузки и скачивания</string>
+    <string name="set_sec_storage">Память и кеш</string>
+    <string name="set_sec_notifications">Уведомления</string>
+    <string name="set_sec_privacy">Конфиденциальность и блокировка</string>
+    <string name="set_sec_about">О приложении</string>
+    <string name="set_app_language">Язык приложения</string>
+    <string name="set_no_results">Нет подходящих настроек</string>
+    <string name="set_app_locked">Ghost Drive заблокирован</string>
+    <string name="set_unlock">Разблокировать</string>
+    <string name="set_wrong_pin">Неверный PIN</string>
+    <string name="set_lang_international">Международные</string>
+
+    <!-- v2.7.3 Show in Telegram -->
+    <string name="action_show_in_telegram">Показать в Telegram</string>
+    <string name="action_private_link">Поделиться ссылкой</string>
+    <string name="tg_show_not_installed">Приложение Telegram не установлено</string>
+    <string name="tg_show_chat_only">Открыто Избранное (не удалось перейти к этому файлу)</string>
+    <string name="tg_show_still_uploading">Файл ещё загружается, открыто Избранное</string>
+    <string name="tg_show_not_ready">Telegram ещё подключается, повторите чуть позже</string>
+</resources>

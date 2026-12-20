@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ghost Drive</string>
+    <string name="login_tagline">Tus Mensajes guardados de Telegram como una nube ilimitada*</string>
+    <string name="login_connecting">Conectando con Telegram…</string>
+    <string name="login_logging_out">Cerrando sesión…</string>
+    <string name="login_step1_title">Paso 1 · API ID y API Hash</string>
+    <string name="login_step1_help">Configuración única:\n1. Toca el botón de abajo para abrir my.telegram.org\n2. Introduce tu número de Telegram (con el prefijo del país) y el código enviado a tu app de Telegram\n3. Toca \"API development tools\"\n4. App title: GhostDrive · Short name: ghostdrive · Platform: Android → Create application\n5. Copia \"App api_id\" y \"App api_hash\" y pégalos aquí</string>
+    <string name="login_open_my_tg">Abrir my.telegram.org</string>
+    <string name="login_keys_note">Tus claves se guardan cifradas solo en este teléfono. No las compartas nunca.</string>
+    <string name="login_continue">Continuar</string>
+    <string name="login_step2_title">Paso 2 · Número de teléfono de Telegram</string>
+    <string name="login_step2_help">Introduce tu número de Telegram con el prefijo del país.</string>
+    <string name="login_send_code">Enviar código</string>
+    <string name="login_step3_title">Paso 3 · Código de verificación</string>
+    <string name="login_otp_via_app">El código de inicio de sesión se envió a tu app de Telegram (en el chat \"Telegram\"), no por SMS.</string>
+    <string name="login_otp_via_sms">El código de inicio de sesión se envió por SMS al %1$s.</string>
+    <string name="login_change_number">Cambiar número</string>
+    <string name="login_verify">Verificar</string>
+    <string name="login_2fa_title">Verificación en dos pasos</string>
+    <string name="login_2fa_help">Introduce la contraseña de verificación en dos pasos de Telegram.</string>
+    <string name="login_btn">Iniciar sesión</string>
+    <string name="login_change_keys">Cambiar API ID / Hash</string>
+    <string name="login_no_account_title">Cuenta no encontrada</string>
+    <string name="login_no_account_body">No existe ninguna cuenta de Telegram con este número. Regístrate primero en la app oficial de Telegram.</string>
+
+    <string name="search_in_drive">Buscar en Drive</string>
+    <string name="tab_home">Inicio</string>
+    <string name="tab_starred">Destacados</string>
+    <string name="tab_photos">Fotos</string>
+    <string name="tab_files">Archivos</string>
+    <string name="fab_new">Nuevo</string>
+    <string name="recent_title">Recientes</string>
+    <string name="my_drive">Mi Drive</string>
+    <string name="storage_used_unlimited">Usado: %1$s · Casi ilimitado*</string>
+    <string name="storage_limit_note">El almacenamiento está en Telegram, que no indica un límite fijo; se aplican las reglas de Telegram. Máximo 2 GB por archivo (Telegram Premium: 4 GB).</string>
+    <string name="storage_files_sub">%1$d archivos · Mensajes guardados de Telegram</string>
+    <string name="sync_running">Sincronizando Mensajes guardados… %1$d archivos</string>
+    <string name="sync_error">Error de sincronización: %1$s</string>
+    <string name="retry">Reintentar</string>
+
+    <string name="empty_home_title">Tu Drive está vacío</string>
+    <string name="empty_home_sub">Toca + Nuevo para subir archivos.\nLos archivos de tus Mensajes guardados de Telegram aparecen aquí automáticamente.</string>
+    <string name="empty_starred_title">No hay elementos destacados</string>
+    <string name="empty_starred_sub">Usa el menú ⋮ de cualquier archivo o carpeta para destacarlo</string>
+    <string name="empty_photos_title">No hay fotos ni vídeos</string>
+    <string name="empty_photos_sub">Las fotos y los vídeos de Mensajes guardados aparecerán aquí</string>
+    <string name="empty_folder_title">La carpeta está vacía</string>
+    <string name="empty_folder_sub">Toca + Nuevo para subir archivos o crear una carpeta</string>
+    <string name="empty_search_title">Buscar en Drive</string>
+    <string name="empty_search_sub">Escribe el nombre o la descripción de un archivo</string>
+    <string name="empty_no_results">No se han encontrado resultados</string>
+
+    <string name="sort_date">Más recientes primero</string>
+    <string name="sort_name">Nombre</string>
+    <string name="sort_size">Más grandes primero</string>
+    <string name="sort_my_order">Mi orden</string>
+    <string name="filter_all">Todo</string>
+    <string name="filter_photos">Fotos</string>
+    <string name="filter_videos">Vídeos</string>
+    <string name="filter_docs">Documentos</string>
+    <string name="filter_audio">Audio</string>
+    <string name="filter_apps">APK</string>
+    <string name="filter_other">Otros</string>
+
+    <string name="action_open">Abrir en la app</string>
+    <string name="action_share">Compartir</string>
+    <string name="action_download">Descargar en la galería / el teléfono</string>
+    <string name="action_star_add">Añadir a Destacados</string>
+    <string name="action_star_remove">Quitar de Destacados</string>
+    <string name="action_rename">Cambiar nombre</string>
+    <string name="action_move">Mover</string>
+    <string name="action_move_up">Subir</string>
+    <string name="action_move_down">Bajar</string>
+    <string name="action_details">Detalles</string>
+    <string name="action_delete">Eliminar</string>
+
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_language">Idioma</string>
+    <string name="lang_hinglish">Hinglish</string>
+    <string name="lang_english">English</string>
+    <string name="lang_hindi">हिंदी (hindi)</string>
+    <string name="settings_theme">Tema</string>
+    <string name="theme_system">Sistema</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Oscuro</string>
+    <string name="settings_stream_cache">Streaming y caché</string>
+    <string name="settings_cache_status">Caché: %1$s · Borrar</string>
+    <string name="settings_cache_cap">Límite de la caché de streaming: %1$d MB</string>
+    <string name="settings_auto_backup">Copia automática de la cámara</string>
+    <string name="settings_auto_backup_title">Subir automáticamente las nuevas fotos y vídeos de la cámara</string>
+    <string name="settings_auto_backup_sub">Los nuevos elementos de DCIM/Camera se guardan en \"Camera Backup\"</string>
+    <string name="settings_wifi_only">Solo con Wi-Fi</string>
+    <string name="settings_ai_section">Ghost AI (en el dispositivo)</string>
+    <string name="settings_ai_url_label">URL directa del modelo de IA (.task)</string>
+    <string name="settings_how_it_works">Cómo funciona</string>
+    <string name="settings_how_it_works_body">• Todos los archivos se guardan en tus Mensajes guardados de Telegram, en la nube ilimitada* de Telegram (*se aplican los límites de Telegram).\n• Los vídeos y el audio se reproducen al instante, como en YouTube, sin esperar a la descarga completa.\n• La caché temporal de streaming tiene un límite y se limpia sola, así que el almacenamiento nunca se llena.\n• Las carpetas, el orden personalizado, las listas de reproducción, los marcadores y los destacados se guardan en \"ghostdrive-index\".\n• El asistente de IA sin conexión funciona por completo en el dispositivo: ningún dato sale de tu teléfono.</string>
+    <string name="settings_logout">Cerrar sesión</string>
+
+    <string name="ai_title">Ghost AI (asistente sin conexión)</string>
+    <string name="ai_download_prompt">Descargar el modelo de IA (~550 MB)</string>
+    <string name="ai_download_desc">Ghost AI funciona totalmente sin conexión en tu teléfono. La descarga se puede reanudar.</string>
+    <string name="ai_ask_hint">Pregunta sobre tu Drive o sobre cómo usar la app…</string>
+
+    <!-- v2.3 video quality -->
+    <string name="rend_phase_download">Obteniendo el original</string>
+    <string name="rend_err_login">No has iniciado sesión en Telegram</string>
+    <string name="rend_err_gone">No se ha encontrado el vídeo</string>
+    <string name="rend_err_read">No se ha podido leer el vídeo</string>
+    <string name="action_edit">Editar</string>
+    <string name="ai_writing">La IA está escribiendo…</string>
+    <string name="ai_done">Ghost AI ha respondido</string>
+    <string name="ai_no_answer">No se ha obtenido respuesta. Vuelve a preguntar.</string>
+    <string name="edit_phase_waiting">Preparando la edición</string>
+    <string name="edit_phase_editing">Editando</string>
+    <string name="edit_phase_model">Descargando el modelo</string>
+    <string name="edit_done_title">Edición completada ✓</string>
+    <string name="edit_done_text">%1$s se está subiendo (se conserva el original)</string>
+    <string name="edit_failed_title">Error al editar</string>
+    <string name="ai_new_chat">Nuevo chat</string>
+    <string name="ai_history">Historial de chats</string>
+    <string name="ai_rename_chat">Cambiar nombre</string>
+    <string name="ai_delete_chat">Eliminar chat</string>
+    <string name="ai_model_fast">Light (1,6 GB, cualquier teléfono)</string>
+    <string name="ai_model_better">Smart (3,1 GB, 6 GB+ de RAM, ve fotos)</string>
+    <string name="ai_confirm">Sí, hazlo</string>
+    <string name="settings_ai_fast_url">URL del modelo Light (vacío = integrado)</string>
+    <string name="settings_ai_better_url">URL del modelo Smart (vacío = integrado)</string>
+    <string name="editor_title_photo">Editar foto</string>
+    <string name="editor_title_video">Editar vídeo</string>
+    <string name="editor_save">Guardar como archivo nuevo</string>
+    <string name="editor_saving">Guardando…</string>
+    <string name="editor_queued">Iniciado en segundo plano: consúltalo en Transferencias</string>
+    <string name="ai_more">Más</string>
+    <string name="ai_show_all">Ver todo</string>
+    <string name="tamper_title">Esta no es la versión oficial de Ghost Drive</string>
+    <string name="tamper_body">Otra persona ha modificado o vuelto a firmar esta copia. Instala la app oficial desde la página de Instagram de Cloud Ghost (@offical_ghost_drive). Tus datos están a salvo.</string>
+    <string name="tamper_close">Cerrar</string>
+
+    <string name="settings_search">Buscar en los ajustes</string>
+    <string name="set_sec_account">Cuenta</string>
+    <string name="set_sec_appearance">Apariencia</string>
+    <string name="set_sec_language">Idioma</string>
+    <string name="set_sec_ai">Ghost AI</string>
+    <string name="set_sec_player">Ghost Player</string>
+    <string name="set_sec_editing">Edición</string>
+    <string name="set_sec_uploads">Subidas y descargas</string>
+    <string name="set_sec_storage">Almacenamiento y caché</string>
+    <string name="set_sec_notifications">Notificaciones</string>
+    <string name="set_sec_privacy">Privacidad y bloqueo de la app</string>
+    <string name="set_sec_about">Información</string>
+    <string name="set_app_language">Idioma de la app</string>
+    <string name="set_no_results">No hay ajustes que coincidan</string>
+    <string name="set_app_locked">Ghost Drive está bloqueado</string>
+    <string name="set_unlock">Desbloquear</string>
+    <string name="set_wrong_pin">PIN incorrecto</string>
+    <string name="set_lang_international">Internacional</string>
+
+    <!-- v2.7.3 Show in Telegram -->
+    <string name="action_show_in_telegram">Mostrar en Telegram</string>
+    <string name="action_private_link">Compartir enlace</string>
+    <string name="tg_show_not_installed">La app de Telegram no está instalada</string>
+    <string name="tg_show_chat_only">Se han abierto los Mensajes guardados (no se pudo ir a este archivo exacto)</string>
+    <string name="tg_show_still_uploading">Este archivo aún se está subiendo; se han abierto los Mensajes guardados</string>
+    <string name="tg_show_not_ready">Telegram aún se está conectando; inténtalo de nuevo en un momento</string>
+</resources>

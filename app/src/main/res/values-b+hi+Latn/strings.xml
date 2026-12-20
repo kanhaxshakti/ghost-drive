@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ghost Drive</string>
+    <string name="login_tagline">Tera Telegram = tera unlimited* Drive\nYour Telegram Saved Messages as a Drive</string>
+    <string name="login_connecting">Telegram se connect ho raha hai… (connecting)</string>
+    <string name="login_logging_out">Logout ho raha hai…</string>
+    <string name="login_step1_title">Step 1 · API ID aur API Hash</string>
+    <string name="login_step1_help">Ye ek baar ka kaam hai (one-time setup):\n1. Neeche button se my.telegram.org kholo\n2. Apna Telegram number daalo (+91 ke saath) → code Telegram app mein aayega, woh daalo\n3. \"API development tools\" pe tap karo\n4. App title: GhostDrive · Short name: ghostdrive · Platform: Android → Create application\n5. \"App api_id\" (number) aur \"App api_hash\" (lamba code) copy karke yahan paste karo</string>
+    <string name="login_open_my_tg">my.telegram.org kholo</string>
+    <string name="login_keys_note">Ye keys sirf tere phone mein encrypted save hoti hain. Kisi ko mat dena.\nKeys stay encrypted on this phone only.</string>
+    <string name="login_continue">Aage badho (Continue)</string>
+    <string name="login_step2_title">Step 2 · Telegram number</string>
+    <string name="login_step2_help">Apna Telegram wala phone number country code ke saath daalo.\nYour Telegram phone number with country code.</string>
+    <string name="login_send_code">Code bhejo (Send code)</string>
+    <string name="login_step3_title">Step 3 · OTP code</string>
+    <string name="login_otp_via_app">Code tere Telegram app mein aaya hai (\"Telegram\" naam ki chat mein), SMS mein nahi.\nThe code was sent to your Telegram app.</string>
+    <string name="login_otp_via_sms">Code SMS se %1$s par aaya hai.\nThe code was sent by SMS.</string>
+    <string name="login_change_number">Number badlo</string>
+    <string name="login_verify">Verify</string>
+    <string name="login_2fa_title">2-Step Verification</string>
+    <string name="login_2fa_help">Tere Telegram par password laga hai. Woh daalo.</string>
+    <string name="login_btn">Login</string>
+    <string name="login_change_keys">API ID / Hash badlo (change keys)</string>
+    <string name="login_no_account_title">Account nahi mila</string>
+    <string name="login_no_account_body">Is number par Telegram account nahi hai. Pehle Telegram app mein account banao, phir yahan login karo.</string>
+
+    <string name="search_in_drive">Search in Drive</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_starred">Starred</string>
+    <string name="tab_photos">Photos</string>
+    <string name="tab_files">Files</string>
+    <string name="fab_new">New</string>
+    <string name="recent_title">Recent</string>
+    <string name="my_drive">My Drive</string>
+    <string name="storage_used_unlimited">Use hua: %1$s · Lagbhag unlimited*</string>
+    <string name="storage_limit_note">Storage Telegram ka hai, koi fixed limit nahi batayi gayi; Telegram ke rules lagu. Ek file max 2 GB (Premium 4 GB).</string>
+    <string name="storage_files_sub">%1$d files · Telegram Saved Messages</string>
+    <string name="sync_running">Saved Messages sync ho raha hai… %1$d files</string>
+    <string name="sync_error">Sync error: %1$s</string>
+    <string name="retry">Retry</string>
+
+    <string name="empty_home_title">Abhi khaali hai</string>
+    <string name="empty_home_sub">+ New dabao aur files upload karo.\nSaved Messages ki files yahan apne aap aayengi.</string>
+    <string name="empty_starred_title">Koi starred file nahi</string>
+    <string name="empty_starred_sub">File ke ⋮ menu se Star karo</string>
+    <string name="empty_photos_title">Koi photo/video nahi</string>
+    <string name="empty_photos_sub">Saved Messages ki photos aur videos yahan dikhengi</string>
+    <string name="empty_folder_title">Folder khaali hai</string>
+    <string name="empty_folder_sub">+ New se files upload karo ya naya folder banao</string>
+    <string name="empty_search_title">Search in Drive</string>
+    <string name="empty_search_sub">File ka naam ya caption likho</string>
+    <string name="empty_no_results">Kuch nahi mila</string>
+
+    <string name="sort_date">Newest first</string>
+    <string name="sort_name">Name</string>
+    <string name="sort_size">Largest first</string>
+    <string name="sort_my_order">My order</string>
+    <string name="filter_all">All</string>
+    <string name="filter_photos">Photos</string>
+    <string name="filter_videos">Videos</string>
+    <string name="filter_docs">Documents</string>
+    <string name="filter_audio">Audio</string>
+    <string name="filter_apps">APKs</string>
+    <string name="filter_other">Other</string>
+
+    <string name="action_open">Open (App ke andar)</string>
+    <string name="action_share">Share</string>
+    <string name="action_download">Download (Gallery / Phone mein save)</string>
+    <string name="action_star_add">Add to Starred</string>
+    <string name="action_star_remove">Remove star</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_move">Move</string>
+    <string name="action_move_up">Move up (Upar karo)</string>
+    <string name="action_move_down">Move down (Neeche karo)</string>
+    <string name="action_details">Details</string>
+    <string name="action_delete">Delete</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_language">Language (Bhasha)</string>
+    <string name="lang_hinglish">Hinglish</string>
+    <string name="lang_english">English</string>
+    <string name="lang_hindi">हिंदी (Hindi)</string>
+    <string name="settings_theme">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_stream_cache">Streaming &amp; Cache</string>
+    <string name="settings_cache_status">Cache: %1$s · Clear</string>
+    <string name="settings_cache_cap">Stream cache limit: %1$d MB</string>
+    <string name="settings_auto_backup">Camera auto-backup</string>
+    <string name="settings_auto_backup_title">Nayi camera photos/videos apne aap upload</string>
+    <string name="settings_auto_backup_sub">DCIM/Camera ki nayi photos \"Camera Backup\" folder mein jayengi</string>
+    <string name="settings_wifi_only">Sirf Wi-Fi par (Wi-Fi only)</string>
+    <string name="settings_ai_section">Ghost AI (on-device)</string>
+    <string name="settings_ai_url_label">AI Model Direct URL (.task)</string>
+    <string name="settings_how_it_works">Kaise kaam karta hai (How it works)</string>
+    <string name="settings_how_it_works_body">• Saari files tere Telegram ke Saved Messages mein rehti hain, Telegram ki unlimited cloud par.\n• Videos aur audio bina poora download kiye YouTube ki tarah seedha stream hote hain.\n• Stream cache automatic saaf hota rehta hai taaki phone ki storage kabhi na bhare.\n• Folders, custom order, playlists, bookmarks aur stars \"ghostdrive-index\" file mein save hote hain.\n• Offline AI Assistant phone ke andar hi chalta hai — koi data bahar nahi jaata.</string>
+    <string name="settings_logout">Logout</string>
+
+    <string name="ai_title">Ghost AI (Offline Assistant)</string>
+    <string name="ai_download_prompt">Download AI model (~550 MB)</string>
+    <string name="ai_download_desc">Ghost AI tere phone par offline chalega. Ek baar download hone ke baad bina internet ke bhi sawaal pooch sakte ho.</string>
+    <string name="ai_ask_hint">Drive ke baare mein poochho… (jaise \"Naruto wali video kahan hai\", \"sabse badi files\")</string>
+
+    <!-- v2.3 video quality -->
+    <string name="rend_phase_download">Original la raha hai</string>
+    <string name="rend_err_login">Telegram login nahi hai</string>
+    <string name="rend_err_gone">Video nahi mili</string>
+    <string name="rend_err_read">Video padh nahi paya</string>
+    <string name="action_edit">Edit karo</string>
+    <string name="ai_writing">AI likh raha hai…</string>
+    <string name="ai_done">Ghost AI ka jawab ready</string>
+    <string name="ai_no_answer">Jawab nahi ban paya, dobara pucho.</string>
+    <string name="edit_phase_waiting">Edit ki taiyari</string>
+    <string name="edit_phase_editing">Edit ho raha hai</string>
+    <string name="edit_phase_model">Model download</string>
+    <string name="edit_done_title">Edit ho gaya ✓</string>
+    <string name="edit_done_text">%1$s upload ho rahi hai (original wahi hai)</string>
+    <string name="edit_failed_title">Edit nahi hua</string>
+    <string name="ai_new_chat">Nayi chat</string>
+    <string name="ai_history">Purani chats</string>
+    <string name="ai_rename_chat">Naam badlo</string>
+    <string name="ai_delete_chat">Chat delete karo</string>
+    <string name="ai_model_fast">Light (1.6 GB, har phone)</string>
+    <string name="ai_model_better">Smart (3.1 GB, 6GB+ RAM, photo bhi dekhta hai)</string>
+    <string name="ai_confirm">Haan, karo</string>
+    <string name="settings_ai_fast_url">Light model URL (khaali = built-in)</string>
+    <string name="settings_ai_better_url">Smart model URL (khaali = built-in)</string>
+    <string name="editor_title_photo">Photo edit</string>
+    <string name="editor_title_video">Video edit</string>
+    <string name="editor_save">Nayi file save karo</string>
+    <string name="editor_saving">Save ho raha hai…</string>
+    <string name="editor_queued">Background mein shuru — Transfers mein dekho</string>
+    <string name="ai_more">Aur dikhao</string>
+    <string name="ai_show_all">Sab dikhao</string>
+    <string name="tamper_title">Ye Ghost Drive ka official version nahi hai</string>
+    <string name="tamper_body">Ye copy badli gayi hai ya kisi aur ne sign ki hai. Official app sirf Cloud Ghost (@offical_ghost_drive) ke Instagram page se install karo. Tumhara data safe hai.</string>
+    <string name="tamper_close">Band karo</string>
+
+    <string name="settings_search">Settings mein search karo</string>
+    <string name="set_sec_account">Account</string>
+    <string name="set_sec_appearance">Look aur theme</string>
+    <string name="set_sec_language">Bhasha (Language)</string>
+    <string name="set_sec_ai">Ghost AI</string>
+    <string name="set_sec_player">Ghost Player</string>
+    <string name="set_sec_editing">Editing</string>
+    <string name="set_sec_uploads">Upload aur download</string>
+    <string name="set_sec_storage">Storage aur cache</string>
+    <string name="set_sec_notifications">Notifications</string>
+    <string name="set_sec_privacy">Privacy aur app lock</string>
+    <string name="set_sec_about">About</string>
+    <string name="set_app_language">App ki bhasha</string>
+    <string name="set_no_results">Koi setting nahi mili</string>
+    <string name="set_app_locked">Ghost Drive locked hai</string>
+    <string name="set_unlock">Unlock karo</string>
+    <string name="set_lang_international">International (bahar ki bhashayein)</string>
+    <string name="set_wrong_pin">Galat PIN</string>
+
+    <!-- v2.7.3 Show in Telegram -->
+    <string name="action_show_in_telegram">Telegram mein dikhao</string>
+    <string name="action_private_link">Link share</string>
+    <string name="tg_show_not_installed">Telegram app install nahi hai</string>
+    <string name="tg_show_chat_only">Saved Messages khol diya (file tak seedha nahi ja paya)</string>
+    <string name="tg_show_still_uploading">Ye file abhi upload ho rahi hai, Saved Messages khol diya</string>
+    <string name="tg_show_not_ready">Telegram abhi connect ho raha hai, thodi der mein try karo</string>
+</resources>

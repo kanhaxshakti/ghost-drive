@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ghost Drive</string>
+    <string name="login_tagline">Pesan Tersimpan Telegram kamu jadi Cloud Drive tanpa batas*</string>
+    <string name="login_connecting">Menghubungkan ke Telegram…</string>
+    <string name="login_logging_out">Sedang keluar…</string>
+    <string name="login_step1_title">Langkah 1 · API ID dan API Hash</string>
+    <string name="login_step1_help">Penyiapan sekali saja:\n1. Ketuk tombol di bawah untuk membuka my.telegram.org\n2. Masukkan nomor telepon Telegram kamu (dengan kode negara) dan kode yang dikirim ke aplikasi Telegram kamu\n3. Ketuk \"API development tools\"\n4. App title: GhostDrive · Short name: ghostdrive · Platform: Android → Create application\n5. Salin \"App api_id\" dan \"App api_hash\" lalu tempel di sini</string>
+    <string name="login_open_my_tg">Buka my.telegram.org</string>
+    <string name="login_keys_note">Kunci kamu tersimpan terenkripsi hanya di ponsel ini. Jangan pernah membagikannya.</string>
+    <string name="login_continue">Lanjutkan</string>
+    <string name="login_step2_title">Langkah 2 · Nomor Telepon Telegram</string>
+    <string name="login_step2_help">Masukkan nomor telepon Telegram kamu dengan kode negara.</string>
+    <string name="login_send_code">Kirim Kode</string>
+    <string name="login_step3_title">Langkah 3 · Kode Verifikasi</string>
+    <string name="login_otp_via_app">Kode masuk dikirim ke aplikasi Telegram kamu (di chat \"Telegram\"), bukan lewat SMS.</string>
+    <string name="login_otp_via_sms">Kode masuk dikirim lewat SMS ke %1$s.</string>
+    <string name="login_change_number">Ganti nomor</string>
+    <string name="login_verify">Verifikasi</string>
+    <string name="login_2fa_title">Verifikasi 2 Langkah</string>
+    <string name="login_2fa_help">Masukkan kata sandi verifikasi 2 langkah Telegram kamu.</string>
+    <string name="login_btn">Masuk</string>
+    <string name="login_change_keys">Ganti API ID / Hash</string>
+    <string name="login_no_account_title">Akun Tidak Ditemukan</string>
+    <string name="login_no_account_body">Tidak ada akun Telegram untuk nomor ini. Silakan daftar dulu di aplikasi Telegram resmi.</string>
+
+    <string name="search_in_drive">Cari di Drive</string>
+    <string name="tab_home">Beranda</string>
+    <string name="tab_starred">Berbintang</string>
+    <string name="tab_photos">Foto</string>
+    <string name="tab_files">File</string>
+    <string name="fab_new">Baru</string>
+    <string name="recent_title">Terbaru</string>
+    <string name="my_drive">Drive Saya</string>
+    <string name="storage_used_unlimited">Terpakai: %1$s · Hampir tanpa batas*</string>
+    <string name="storage_limit_note">Penyimpanan ada di Telegram, yang tidak menyebutkan batas tetap; aturan Telegram berlaku. Maks. 2 GB per file (Telegram Premium: 4 GB).</string>
+    <string name="storage_files_sub">%1$d file · Pesan Tersimpan Telegram</string>
+    <string name="sync_running">Menyinkronkan Pesan Tersimpan… %1$d file</string>
+    <string name="sync_error">Gagal sinkronisasi: %1$s</string>
+    <string name="retry">Coba lagi</string>
+
+    <string name="empty_home_title">Drive Kosong</string>
+    <string name="empty_home_sub">Ketuk + Baru untuk mengunggah file.\nFile di Pesan Tersimpan Telegram kamu akan muncul di sini secara otomatis.</string>
+    <string name="empty_starred_title">Tidak Ada Item Berbintang</string>
+    <string name="empty_starred_sub">Gunakan menu ⋮ pada file atau folder untuk memberinya bintang</string>
+    <string name="empty_photos_title">Tidak Ada Foto atau Video</string>
+    <string name="empty_photos_sub">Foto dan video dari Pesan Tersimpan akan muncul di sini</string>
+    <string name="empty_folder_title">Folder Kosong</string>
+    <string name="empty_folder_sub">Ketuk + Baru untuk mengunggah file atau membuat folder</string>
+    <string name="empty_search_title">Cari di Drive</string>
+    <string name="empty_search_sub">Ketik nama file atau keterangan</string>
+    <string name="empty_no_results">Tidak ada hasil</string>
+
+    <string name="sort_date">Terbaru dulu</string>
+    <string name="sort_name">Nama</string>
+    <string name="sort_size">Terbesar dulu</string>
+    <string name="sort_my_order">Urutan saya</string>
+    <string name="filter_all">Semua</string>
+    <string name="filter_photos">Foto</string>
+    <string name="filter_videos">Video</string>
+    <string name="filter_docs">Dokumen</string>
+    <string name="filter_audio">Audio</string>
+    <string name="filter_apps">APK</string>
+    <string name="filter_other">Lainnya</string>
+
+    <string name="action_open">Buka di Aplikasi</string>
+    <string name="action_share">Bagikan</string>
+    <string name="action_download">Unduh ke Galeri / Ponsel</string>
+    <string name="action_star_add">Tambahkan ke Berbintang</string>
+    <string name="action_star_remove">Hapus bintang</string>
+    <string name="action_rename">Ganti nama</string>
+    <string name="action_move">Pindahkan</string>
+    <string name="action_move_up">Pindah ke atas</string>
+    <string name="action_move_down">Pindah ke bawah</string>
+    <string name="action_details">Detail</string>
+    <string name="action_delete">Hapus</string>
+
+    <string name="settings_title">Setelan</string>
+    <string name="settings_language">Bahasa</string>
+    <string name="lang_hinglish">Hinglish</string>
+    <string name="lang_english">English</string>
+    <string name="lang_hindi">हिंदी (Hindi)</string>
+    <string name="settings_theme">Tema</string>
+    <string name="theme_system">Sistem</string>
+    <string name="theme_light">Terang</string>
+    <string name="theme_dark">Gelap</string>
+    <string name="settings_stream_cache">Streaming &amp; Cache</string>
+    <string name="settings_cache_status">Cache: %1$s · Hapus</string>
+    <string name="settings_cache_cap">Batas cache streaming: %1$d MB</string>
+    <string name="settings_auto_backup">Cadangan otomatis kamera</string>
+    <string name="settings_auto_backup_title">Unggah otomatis foto &amp; video kamera yang baru</string>
+    <string name="settings_auto_backup_sub">Item baru di DCIM/Camera dicadangkan ke \"Camera Backup\"</string>
+    <string name="settings_wifi_only">Hanya Wi-Fi</string>
+    <string name="settings_ai_section">Ghost AI (di perangkat)</string>
+    <string name="settings_ai_url_label">URL langsung model AI (.task)</string>
+    <string name="settings_how_it_works">Cara kerjanya</string>
+    <string name="settings_how_it_works_body">• Semua file tersimpan di Pesan Tersimpan Telegram kamu, di cloud Telegram yang tanpa batas* (*batasan Telegram berlaku).\n• Video dan audio langsung diputar seperti YouTube tanpa menunggu unduhan selesai.\n• Cache streaming sementara dibatasi dan dibersihkan otomatis, jadi penyimpanan tidak pernah penuh.\n• Folder, urutan khusus, playlist, penanda, dan bintang disimpan di \"ghostdrive-index\".\n• Asisten AI Offline berjalan sepenuhnya di perangkat — tidak ada data yang keluar dari ponsel kamu.</string>
+    <string name="settings_logout">Keluar</string>
+
+    <string name="ai_title">Ghost AI (Asisten Offline)</string>
+    <string name="ai_download_prompt">Unduh model AI (~550 MB)</string>
+    <string name="ai_download_desc">Ghost AI berjalan sepenuhnya offline di ponsel kamu. Unduhan bisa dilanjutkan.</string>
+    <string name="ai_ask_hint">Tanya soal Drive kamu atau cara pakai aplikasi…</string>
+
+    <!-- v2.3 video quality -->
+    <string name="rend_phase_download">Mengambil file asli</string>
+    <string name="rend_err_login">Belum masuk ke Telegram</string>
+    <string name="rend_err_gone">Video tidak ditemukan</string>
+    <string name="rend_err_read">Tidak bisa membaca video</string>
+    <string name="action_edit">Edit</string>
+    <string name="ai_writing">AI sedang menulis…</string>
+    <string name="ai_done">Ghost AI membalas</string>
+    <string name="ai_no_answer">Tidak ada jawaban — silakan tanya lagi.</string>
+    <string name="edit_phase_waiting">Menyiapkan edit</string>
+    <string name="edit_phase_editing">Mengedit</string>
+    <string name="edit_phase_model">Mengunduh model</string>
+    <string name="edit_done_title">Edit selesai ✓</string>
+    <string name="edit_done_text">%1$s sedang diunggah (file asli tetap disimpan)</string>
+    <string name="edit_failed_title">Edit gagal</string>
+    <string name="ai_new_chat">Chat baru</string>
+    <string name="ai_history">Riwayat chat</string>
+    <string name="ai_rename_chat">Ganti nama</string>
+    <string name="ai_delete_chat">Hapus chat</string>
+    <string name="ai_model_fast">Light (1,6 GB, untuk semua ponsel)</string>
+    <string name="ai_model_better">Smart (3,1 GB, RAM 6 GB+, bisa melihat foto)</string>
+    <string name="ai_confirm">Ya, lakukan</string>
+    <string name="settings_ai_fast_url">URL model Light (kosong = bawaan)</string>
+    <string name="settings_ai_better_url">URL model Smart (kosong = bawaan)</string>
+    <string name="editor_title_photo">Edit foto</string>
+    <string name="editor_title_video">Edit video</string>
+    <string name="editor_save">Simpan sebagai file baru</string>
+    <string name="editor_saving">Menyimpan…</string>
+    <string name="editor_queued">Berjalan di latar belakang — lihat Transfer</string>
+    <string name="ai_more">Lainnya</string>
+    <string name="ai_show_all">Tampilkan semua</string>
+    <string name="tamper_title">Ini bukan versi resmi Ghost Drive</string>
+    <string name="tamper_body">Salinan ini telah diubah atau ditandatangani ulang oleh orang lain. Instal aplikasi resmi dari halaman Instagram Cloud Ghost (@offical_ghost_drive). Data kamu aman.</string>
+    <string name="tamper_close">Tutup</string>
+
+    <string name="settings_search">Cari setelan</string>
+    <string name="set_sec_account">Akun</string>
+    <string name="set_sec_appearance">Tampilan</string>
+    <string name="set_sec_language">Bahasa</string>
+    <string name="set_sec_ai">Ghost AI</string>
+    <string name="set_sec_player">Ghost Player</string>
+    <string name="set_sec_editing">Pengeditan</string>
+    <string name="set_sec_uploads">Unggahan dan unduhan</string>
+    <string name="set_sec_storage">Penyimpanan dan cache</string>
+    <string name="set_sec_notifications">Notifikasi</string>
+    <string name="set_sec_privacy">Privasi dan kunci aplikasi</string>
+    <string name="set_sec_about">Tentang</string>
+    <string name="set_app_language">Bahasa aplikasi</string>
+    <string name="set_no_results">Tidak ada setelan yang cocok</string>
+    <string name="set_app_locked">Ghost Drive terkunci</string>
+    <string name="set_unlock">Buka kunci</string>
+    <string name="set_wrong_pin">PIN salah</string>
+    <string name="set_lang_international">Internasional</string>
+
+    <!-- v2.7.3 Show in Telegram -->
+    <string name="action_show_in_telegram">Tampilkan di Telegram</string>
+    <string name="action_private_link">Bagikan tautan</string>
+    <string name="tg_show_not_installed">Aplikasi Telegram belum terpasang</string>
+    <string name="tg_show_chat_only">Pesan Tersimpan dibuka (tidak bisa langsung ke file ini)</string>
+    <string name="tg_show_still_uploading">File ini masih diunggah, Pesan Tersimpan dibuka</string>
+    <string name="tg_show_not_ready">Telegram masih menghubungkan, coba lagi sebentar lagi</string>
+</resources>

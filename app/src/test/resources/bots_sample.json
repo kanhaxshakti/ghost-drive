@@ -1,0 +1,990 @@
+{
+ "version": 1,
+ "updated": "2026-11-03",
+ "categories": [
+  {
+   "id": "official",
+   "name": "Official Telegram",
+   "icon": "verified",
+   "adult": false,
+   "bots": [
+    {
+     "username": "BotFather",
+     "name": "BotFather",
+     "desc_en": "Telegram's own bot to create and manage your bots.",
+     "desc_hi": "Telegram ka official bot — apne bots banao aur manage karo.",
+     "free": true,
+     "official": true,
+     "tg_verified_badge": true,
+     "verified_at": "2026-11-03",
+     "notes": "Official Telegram bot (blue check on t.me)."
+    },
+    {
+     "username": "SpamBot",
+     "name": "Spam Info Bot",
+     "desc_en": "Check if your account is limited for spam and ask to lift it.",
+     "desc_hi": "Account spam limit mein hai ya nahi check karo, hatane ki request bhejo.",
+     "free": true,
+     "official": true,
+     "tg_verified_badge": true,
+     "verified_at": "2026-11-03",
+     "notes": "Official Telegram bot (blue check). Telegram never asks for your login code here."
+    },
+    {
+     "username": "foursquare",
+     "name": "Foursquare",
+     "desc_en": "Find nearby restaurants and places and share addresses.",
+     "desc_hi": "Aas-paas ke restaurant/jagah dhundo aur address share karo.",
+     "free": true,
+     "official": true,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Official Telegram inline bot."
+    },
+    {
+     "username": "QuizBot",
+     "name": "Quiz Bot",
+     "desc_en": "Create multiple-choice quizzes and play them with friends.",
+     "desc_hi": "Quiz banao aur doston ke saath khelo.",
+     "free": true,
+     "official": true,
+     "tg_verified_badge": true,
+     "verified_at": "2026-11-03",
+     "notes": "Official Telegram bot (blue check)."
+    },
+    {
+     "username": "vote",
+     "name": "VoteBot",
+     "desc_en": "Create polls and share them in any chat.",
+     "desc_hi": "Poll banao aur kisi bhi chat mein share karo.",
+     "free": true,
+     "official": true,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Official Telegram inline bot."
+    },
+    {
+     "username": "like",
+     "name": "LikeBot",
+     "desc_en": "Create posts with emoji like-buttons.",
+     "desc_hi": "Emoji like-button wale posts banao.",
+     "free": true,
+     "official": true,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Official Telegram inline bot."
+    },
+    {
+     "username": "telegraph",
+     "name": "Telegraph",
+     "desc_en": "Log in to Telegra.ph, manage your articles and see views.",
+     "desc_hi": "Telegra.ph pe articles likho, manage karo, views dekho.",
+     "free": true,
+     "official": true,
+     "tg_verified_badge": true,
+     "verified_at": "2026-11-03",
+     "notes": "Official Telegram bot (blue check)."
+    },
+    {
+     "username": "wiki",
+     "name": "Wikipedia Search",
+     "desc_en": "Search Wikipedia from any chat (type @wiki).",
+     "desc_hi": "Kisi bhi chat mein @wiki likh ke Wikipedia search karo.",
+     "free": true,
+     "official": true,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Official Telegram inline bot."
+    },
+    {
+     "username": "imdb",
+     "name": "IMDb",
+     "desc_en": "Look up movie info from any chat (type @imdb).",
+     "desc_hi": "Kisi bhi chat mein @imdb likh ke movie ki info dekho.",
+     "free": true,
+     "official": true,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Official Telegram inline bot; info only, no movie downloads."
+    },
+    {
+     "username": "vid",
+     "name": "Video Search for YouTube",
+     "desc_en": "Find and share YouTube videos from any chat (type @vid).",
+     "desc_hi": "@vid likh ke YouTube video dhundo aur share karo.",
+     "free": true,
+     "official": true,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Official Telegram inline bot; search/share only."
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "name": "AI assistants & images",
+   "icon": "smart_toy",
+   "adult": false,
+   "bots": [
+    {
+     "username": "CopilotOfficialBot",
+     "name": "Microsoft Copilot",
+     "desc_en": "Microsoft's official AI chat assistant in Telegram.",
+     "desc_hi": "Microsoft ka official AI assistant — kuch bhi pucho.",
+     "free": true,
+     "official": true,
+     "tg_verified_badge": true,
+     "verified_at": "2026-11-03",
+     "notes": "Official Microsoft bot (blue check; launch covered by TechCrunch, The Verge, PCMag). It asks you to share your phone number with Microsoft to start; text chat."
+    },
+    {
+     "username": "askplexbot",
+     "name": "Perplexity",
+     "desc_en": "Perplexity's official AI answer engine with web sources.",
+     "desc_hi": "Perplexity ka official AI — sawaal pucho, web se jawab.",
+     "free": true,
+     "official": true,
+     "tg_verified_badge": true,
+     "verified_at": "2026-11-03",
+     "notes": "Official Perplexity bot (blue check; linked from perplexity.ai)."
+    },
+    {
+     "username": "GrokAI",
+     "name": "Grok",
+     "desc_en": "xAI's Grok AI chat, built into Telegram.",
+     "desc_hi": "xAI ka Grok AI — Telegram ke andar chat.",
+     "free": true,
+     "official": true,
+     "tg_verified_badge": true,
+     "verified_at": "2026-11-03",
+     "notes": "Official (blue check). Per its own page, free only for Telegram Premium subscribers."
+    },
+    {
+     "username": "soyluzia_bot",
+     "name": "Luzia",
+     "desc_en": "Free AI assistant: chat, translate, answer questions, make images.",
+     "desc_hi": "Free AI assistant — chat, translate, sawaal, images.",
+     "free": true,
+     "official": true,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Official Luzia bot (linked on luzia.com's blog). No blue check on Telegram. Page text is Spanish; it chats in other languages."
+    },
+    {
+     "username": "gigachat_bot",
+     "name": "GigaChat",
+     "desc_en": "Sber's free AI: text, images, music, photo and file reading.",
+     "desc_hi": "Sber ka free AI — text, image, music, photo/file samajhta hai.",
+     "free": true,
+     "official": true,
+     "tg_verified_badge": true,
+     "verified_at": "2026-11-03",
+     "notes": "Official Sber bot (blue check). Russian-first interface."
+    },
+    {
+     "username": "GPT4Telegrambot",
+     "name": "ChatGPT (GPT4Telegrambot)",
+     "desc_en": "All-in-one AI bot with several chat and image models.",
+     "desc_hi": "Ek bot mein kai AI models — chat aur image.",
+     "free": "freemium",
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party, NOT made by OpenAI. Popular and widely covered; free limit, then paid plans."
+    },
+    {
+     "username": "syntxaibot",
+     "name": "Syntx AI",
+     "desc_en": "AI aggregator for image and video generation plus chat.",
+     "desc_hi": "Image/video banane aur chat ke liye AI bot.",
+     "free": "freemium",
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party aggregator. Small free allowance; most generation is paid."
+    },
+    {
+     "username": "kandinsky21_bot",
+     "name": "Kandinsky",
+     "desc_en": "Sber's text-to-image generator.",
+     "desc_hi": "Sber ka AI — text likho, image ban jayegi.",
+     "free": true,
+     "official": true,
+     "tg_verified_badge": true,
+     "verified_at": "2026-11-03",
+     "notes": "Official Sber AI bot (blue check). Russian-first interface."
+    }
+   ]
+  },
+  {
+   "id": "image_edit",
+   "name": "Image editing & OCR",
+   "icon": "photo_filter",
+   "adult": false,
+   "bots": [
+    {
+     "username": "bg_remove_ai_bot",
+     "name": "AI Background Remover",
+     "desc_en": "Remove the background from any photo.",
+     "desc_hi": "Kisi bhi photo ka background hatao.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party. Listed in several bot lists and creator posts."
+    },
+    {
+     "username": "restoration_photo_bot",
+     "name": "Restoration face · UpScale",
+     "desc_en": "Restore faces, upscale and colourize old photos.",
+     "desc_hi": "Purani photo saaf karo, HD karo, colour bharo.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party. Free to start; limits and paid extras not checked. Upload only photos you're OK sharing."
+    },
+    {
+     "username": "TexifyBot",
+     "name": "Texify — Image to Text",
+     "desc_en": "Turn a photo of a page or document into editable text (OCR, 100+ languages).",
+     "desc_hi": "Photo/document se text nikaalo (OCR).",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party OCR bot. Paid extras not checked."
+    },
+    {
+     "username": "the_ocr_bot",
+     "name": "Image to Text (OCR)",
+     "desc_en": "Extract text from images.",
+     "desc_hi": "Image se text copy karo.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party; featured in lists on how2shout, Medium and GitHub."
+    },
+    {
+     "username": "imageToText_bot",
+     "name": "Image To Text [OCR]",
+     "desc_en": "Extract text from images (OCR).",
+     "desc_hi": "Image ka text nikaalo.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party, donation-supported."
+    }
+   ]
+  },
+  {
+   "id": "video_edit",
+   "name": "Video editing & compression",
+   "icon": "video_settings",
+   "adult": false,
+   "bots": [
+    {
+     "username": "ResizeVideoBot",
+     "name": "Resize | Compress Video",
+     "desc_en": "Compress video or convert it to 144p–1080p.",
+     "desc_hi": "Video ka size chhota karo, 144p–1080p mein badlo.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party (BytesBots). Its page says beta."
+    },
+    {
+     "username": "vidcom_robot",
+     "name": "Video Compressor Bot",
+     "desc_en": "Compress videos to send them faster.",
+     "desc_hi": "Video compress karke jaldi bhejo.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party; has a public live-status channel."
+    },
+    {
+     "username": "TelescopyBot",
+     "name": "Telescopy",
+     "desc_en": "Turn a video into a round Telegram video message.",
+     "desc_hi": "Video ko gol (round) video message banao.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party with its own site and privacy policy (telesco.fi). Recommended on r/Telegram."
+    },
+    {
+     "username": "roundnotebot",
+     "name": "Roundy",
+     "desc_en": "Make round video notes from your videos.",
+     "desc_hi": "Apne video se round video note banao.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party, running since 2017 per its page."
+    },
+    {
+     "username": "VideoToGifConverterBot",
+     "name": "Video to Gif Converter",
+     "desc_en": "Convert videos to GIFs, extract audio and more.",
+     "desc_hi": "Video se GIF banao, audio nikaalo.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party."
+    },
+    {
+     "username": "Gifcreator_bot",
+     "name": "Gifcreator",
+     "desc_en": "Make a GIF animation from a set of photos.",
+     "desc_hi": "Kai photos se GIF animation banao.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party; Russian developer, featured on Lifehacker.ru."
+    }
+   ]
+  },
+  {
+   "id": "downloaders",
+   "name": "Social media downloaders",
+   "icon": "download",
+   "adult": false,
+   "bots": [
+    {
+     "username": "SaveAsBot",
+     "name": "Save As Bot",
+     "desc_en": "Save Instagram photos, videos, reels and stories by link.",
+     "desc_hi": "Link bhejo — Instagram photo/video/reel save karo.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party, ad-supported, Russian-language page. Save only your own content or content you're allowed to."
+    },
+    {
+     "username": "InstaSaveBot",
+     "name": "InstaSave",
+     "desc_en": "Download Instagram stories, images and videos by link.",
+     "desc_hi": "Instagram story/photo/video link se download.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party, ad-supported. Save only content you're allowed to."
+    },
+    {
+     "username": "Allsaverbot",
+     "name": "All Saver",
+     "desc_en": "Video downloader for Instagram, YouTube and more.",
+     "desc_hi": "Instagram, YouTube wagairah ke video download.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party, ad-supported. YouTube's terms limit downloads; use only for your own or permitted content."
+    },
+    {
+     "username": "ttsavebot",
+     "name": "TT Save",
+     "desc_en": "Download TikTok videos by link.",
+     "desc_hi": "TikTok video link se download.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party, ad-supported. Use only for permitted content."
+    },
+    {
+     "username": "twittervid_bot",
+     "name": "Twitter (X) Media Downloader",
+     "desc_en": "Download videos, GIFs and images from X (Twitter).",
+     "desc_hi": "X (Twitter) ke video/GIF/photo download.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party, ad-supported."
+    },
+    {
+     "username": "redditdownloader_bot",
+     "name": "Reddit Video Downloader",
+     "desc_en": "Download Reddit videos with sound.",
+     "desc_hi": "Reddit video awaaz ke saath download.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party."
+    },
+    {
+     "username": "utubebot",
+     "name": "utubebot",
+     "desc_en": "Video downloader with MP3 conversion; inline search.",
+     "desc_hi": "Video download + MP3 mein convert.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party. YouTube's terms limit downloads; use only for your own or permitted content."
+    }
+   ]
+  },
+  {
+   "id": "files_pdf",
+   "name": "Files & PDF",
+   "icon": "picture_as_pdf",
+   "adult": false,
+   "bots": [
+    {
+     "username": "newfileconverterbot",
+     "name": "File Converter",
+     "desc_en": "Convert images, audio, video and documents between formats.",
+     "desc_hi": "Image, audio, video, document ka format badlo.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party; one of the most-listed converter bots."
+    },
+    {
+     "username": "pdfbot",
+     "name": "PDF Bot",
+     "desc_en": "Merge, split, compress, watermark PDFs; make PDFs from text or web pages.",
+     "desc_hi": "PDF jodo, todo, compress karo, watermark lagao.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party with an official update channel."
+    },
+    {
+     "username": "topdf_bot",
+     "name": "To PDF",
+     "desc_en": "Convert .doc, .docx, .odt, .txt or .jpg files to PDF.",
+     "desc_hi": "Word/text/JPG ko PDF banao.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party."
+    },
+    {
+     "username": "Office2pdf_bot",
+     "name": "Office2pdf",
+     "desc_en": "Convert Word, Excel, PowerPoint files and images to PDF.",
+     "desc_hi": "Word/Excel/PPT/images ko PDF banao.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party with a support channel."
+    },
+    {
+     "username": "ONLYOFFICE_bot",
+     "name": "ONLYOFFICE",
+     "desc_en": "Create, edit and convert docs, sheets, slides and PDFs.",
+     "desc_hi": "Docs, sheets, slides, PDF banao, edit aur convert karo.",
+     "free": true,
+     "official": true,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Official ONLYOFFICE bot (linked from ONLYOFFICE's help center)."
+    },
+    {
+     "username": "UnzipRobot",
+     "name": "Unzip Bot",
+     "desc_en": "Extract ZIP, RAR and other archives, including password-protected ones.",
+     "desc_hi": "ZIP/RAR files kholo (password wali bhi).",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party."
+    }
+   ]
+  },
+  {
+   "id": "speech",
+   "name": "Voice to text & text to voice",
+   "icon": "record_voice_over",
+   "adult": false,
+   "bots": [
+    {
+     "username": "voicybot",
+     "name": "Voicy",
+     "desc_en": "Convert voice messages, audio and video notes to text.",
+     "desc_hi": "Voice message ko text mein badlo.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party, open source (GitHub), long-running, has its own site."
+    },
+    {
+     "username": "transcriber_bot",
+     "name": "Transcriber Bot",
+     "desc_en": "Transcribe voice messages and pictures into text.",
+     "desc_hi": "Voice note aur photo se text banao.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party. Free to start; limits and paid extras not checked."
+    },
+    {
+     "username": "texttsbot",
+     "name": "Text to Speech Bot",
+     "desc_en": "Turn text into spoken audio.",
+     "desc_hi": "Text likho, awaaz mein suno.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party."
+    },
+    {
+     "username": "Txt2SpeechBot",
+     "name": "Text 2 Speech Bot",
+     "desc_en": "Text to audio in several languages; store your own audios.",
+     "desc_hi": "Kai bhashaon mein text se audio.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party."
+    },
+    {
+     "username": "TTSBot",
+     "name": "Text To Speech",
+     "desc_en": "Convert any text to audio.",
+     "desc_hi": "Koi bhi text audio mein badlo.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party."
+    }
+   ]
+  },
+  {
+   "id": "translate",
+   "name": "Translation & language",
+   "icon": "translate",
+   "adult": false,
+   "bots": [
+    {
+     "username": "YTranslateBot",
+     "name": "Yandex Translate",
+     "desc_en": "Translate messages into many languages; works in groups too.",
+     "desc_hi": "Messages ko kisi bhi bhasha mein translate karo.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Uses Yandex technology; covered by ITMO University news."
+    },
+    {
+     "username": "TgTranslatorBot",
+     "name": "Translator",
+     "desc_en": "Translate messages inside group chats.",
+     "desc_hi": "Group chat ke messages translate karo.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party, open source (GitHub)."
+    },
+    {
+     "username": "AndyRobot",
+     "name": "Andy English Bot",
+     "desc_en": "Practise English: chat, new words, grammar, games.",
+     "desc_hi": "English practice — baat karo, words, grammar seekho.",
+     "free": "freemium",
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party; long-running, featured by ITMO and Habr."
+    },
+    {
+     "username": "Dictrobot",
+     "name": "Dictionary Bot",
+     "desc_en": "Inline English dictionary: type @Dictrobot word.",
+     "desc_hi": "@Dictrobot likh ke English word ka matlab dekho.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party inline bot."
+    }
+   ]
+  },
+  {
+   "id": "utility",
+   "name": "QR & everyday tools",
+   "icon": "qr_code_2",
+   "adult": false,
+   "bots": [
+    {
+     "username": "qrcodegen_bot",
+     "name": "QRcoder",
+     "desc_en": "Make QR codes and read QR codes from photos.",
+     "desc_hi": "QR code banao aur photo se QR padho.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party."
+    },
+    {
+     "username": "TheQRbot",
+     "name": "QR Bot",
+     "desc_en": "Generate QR codes from text or links.",
+     "desc_hi": "Text/link se QR code banao.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party."
+    },
+    {
+     "username": "Resolvemebot",
+     "name": "ResolveMe",
+     "desc_en": "Expand short links to see where they really go.",
+     "desc_hi": "Short link kholne se pehle asli link dekho.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party (wjclub). Useful against phishing links."
+    },
+    {
+     "username": "DrWebBot",
+     "name": "Dr.Web",
+     "desc_en": "Scan files and links for malware; works in groups.",
+     "desc_hi": "File aur link mein virus check karo.",
+     "free": true,
+     "official": true,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Official Dr.Web antivirus bot (announced on drweb.com)."
+    },
+    {
+     "username": "ExchangeRatesBot",
+     "name": "Exchange Rates",
+     "desc_en": "Current currency exchange rates.",
+     "desc_hi": "Currency ke aaj ke rate dekho.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party."
+    },
+    {
+     "username": "DropMailBot",
+     "name": "DropMail",
+     "desc_en": "Temporary email inbox in Telegram.",
+     "desc_hi": "Temporary email address banao.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Bot of the dropmail.me service. For privacy on sign-ups; don't use for important accounts."
+    },
+    {
+     "username": "TempMail_org_bot",
+     "name": "Temp Mail",
+     "desc_en": "Disposable email from temp-mail.org.",
+     "desc_hi": "Disposable email (temp-mail.org).",
+     "free": "freemium",
+     "official": true,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Official bot of temp-mail.org per its page. Don't use for important accounts."
+    }
+   ]
+  },
+  {
+   "id": "stickers",
+   "name": "Stickers & GIFs",
+   "icon": "emoji_emotions",
+   "adult": false,
+   "bots": [
+    {
+     "username": "Stickers",
+     "name": "Stickers Bot",
+     "desc_en": "Telegram's official tool to create sticker packs and see their stats.",
+     "desc_hi": "Apna sticker pack banao (official).",
+     "free": true,
+     "official": true,
+     "tg_verified_badge": true,
+     "verified_at": "2026-11-03",
+     "notes": "Official Telegram bot (blue check)."
+    },
+    {
+     "username": "sticker",
+     "name": "StickerBot",
+     "desc_en": "Find stickers for any emoji (type @sticker).",
+     "desc_hi": "@sticker likh ke emoji ke stickers dhundo.",
+     "free": true,
+     "official": true,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Official Telegram inline bot."
+    },
+    {
+     "username": "gif",
+     "name": "GIF Search",
+     "desc_en": "Search and send GIFs (type @gif).",
+     "desc_hi": "@gif likh ke GIF dhundo aur bhejo.",
+     "free": true,
+     "official": true,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Official Telegram inline bot."
+    },
+    {
+     "username": "fStikBot",
+     "name": "fStik",
+     "desc_en": "Make stickers and emoji from photos, videos and GIFs; sticker search.",
+     "desc_hi": "Photo/video/GIF se sticker aur emoji banao.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party, open source (GitHub), own site fstik.app."
+    },
+    {
+     "username": "EzStickerBot",
+     "name": "EzStickerBot",
+     "desc_en": "Send photos and it turns them into stickers.",
+     "desc_hi": "Photo bhejo, sticker ban jayega.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party, open source (GitHub)."
+    },
+    {
+     "username": "stickerdownloadbot",
+     "name": "Sticker Downloader",
+     "desc_en": "Download stickers as JPG/PNG/WEBP or a whole pack as ZIP.",
+     "desc_hi": "Sticker JPG/PNG mein ya poora pack ZIP mein download.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party."
+    },
+    {
+     "username": "DownloadStickersBot",
+     "name": "Sticker Downloader",
+     "desc_en": "Download stickers or whole packs in JPG, PNG, WEBP or ZIP.",
+     "desc_hi": "Stickers/poora pack download karo.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party."
+    },
+    {
+     "username": "StickerOptimizerBot",
+     "name": "Sticker Optimizer",
+     "desc_en": "Resize and fix images to Telegram's sticker size and limits.",
+     "desc_hi": "Image ko sticker ke size mein theek karo.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party, by a known Telegram library developer."
+    },
+    {
+     "username": "ImageResizeBot",
+     "name": "Image Resize",
+     "desc_en": "Resize images for Telegram sticker packs.",
+     "desc_hi": "Sticker pack ke liye image resize karo.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party, open source (GitHub link on its page)."
+    }
+   ]
+  },
+  {
+   "id": "music",
+   "name": "Music recognition",
+   "icon": "music_note",
+   "adult": false,
+   "bots": [
+    {
+     "username": "songidbot",
+     "name": "SongID",
+     "desc_en": "Identify a song from audio, like Shazam.",
+     "desc_hi": "Gaana sunao, naam batayega.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party, open source (GitHub). Recognition only, no downloads."
+    },
+    {
+     "username": "auddbot",
+     "name": "AudD",
+     "desc_en": "Identify music in voice messages, audio and videos.",
+     "desc_hi": "Voice/audio/video se gaane ka naam pata karo.",
+     "free": true,
+     "official": true,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Bot of the AudD music-recognition company (audd.io)."
+    }
+   ]
+  },
+  {
+   "id": "productivity",
+   "name": "Reminders & productivity",
+   "icon": "event_note",
+   "adult": false,
+   "bots": [
+    {
+     "username": "skeddybot",
+     "name": "Skeddy",
+     "desc_en": "Reminders in plain words: 'remind me tomorrow at 9'.",
+     "desc_hi": "Simple reminder — 'kal 9 baje yaad dilana'.",
+     "free": "freemium",
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party with its own site skeddy.me; Pro plan exists."
+    },
+    {
+     "username": "IFTTT",
+     "name": "IFTTT",
+     "desc_en": "Connect your groups or channels to 360+ other services.",
+     "desc_hi": "Group/channel ko 360+ services se jodo.",
+     "free": "freemium",
+     "official": true,
+     "tg_verified_badge": true,
+     "verified_at": "2026-11-03",
+     "notes": "Official IFTTT bot (blue check). Needs an IFTTT account."
+    },
+    {
+     "username": "TheFeedReaderBot",
+     "name": "Feed Reader Bot",
+     "desc_en": "Get alerts for new posts from RSS feeds, X or YouTube channels.",
+     "desc_hi": "RSS/YouTube/X ke naye posts ki alert pao.",
+     "free": "freemium",
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party with its own site; free plan has limits."
+    },
+    {
+     "username": "Notepadbot",
+     "name": "Notepad · AI",
+     "desc_en": "Save notes by text, voice or forwards; AI search.",
+     "desc_hi": "Notes save karo (text/voice), AI se dhundo.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party. Paid extras not checked."
+    }
+   ]
+  },
+  {
+   "id": "groups",
+   "name": "Group & channel tools",
+   "icon": "groups",
+   "adult": false,
+   "bots": [
+    {
+     "username": "MissRose_bot",
+     "name": "Rose",
+     "desc_en": "Powerful group moderation: rules, warnings, anti-spam.",
+     "desc_hi": "Group manage karo — rules, warn, anti-spam.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party, very widely used, own site missrose.org."
+    },
+    {
+     "username": "Combot",
+     "name": "Combot",
+     "desc_en": "Group moderation, analytics and anti-spam since 2016.",
+     "desc_hi": "Group moderation, stats aur anti-spam.",
+     "free": "freemium",
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party, long-running, own site combot.org."
+    },
+    {
+     "username": "GroupHelpBot",
+     "name": "Group Help",
+     "desc_en": "All-in-one group management bot.",
+     "desc_hi": "Group manage karne ka complete bot.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party, widely used."
+    },
+    {
+     "username": "Shieldy_bot",
+     "name": "Shieldy",
+     "desc_en": "Stops spam bots joining groups with a captcha.",
+     "desc_hi": "Group mein spam bots ko captcha se roko.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party, open source (GitHub)."
+    },
+    {
+     "username": "ControllerBot",
+     "name": "Controller Bot",
+     "desc_en": "Rich posts, buttons and stats for channel owners.",
+     "desc_hi": "Channel ke liye stylish posts, buttons, stats.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party, long-running."
+    },
+    {
+     "username": "PostBot",
+     "name": "Post Bot",
+     "desc_en": "Post builder with templates and inline buttons.",
+     "desc_hi": "Templates aur buttons ke saath post banao.",
+     "free": true,
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Third-party."
+    },
+    {
+     "username": "tgstat_bot",
+     "name": "TGStat Bot",
+     "desc_en": "Statistics for any Telegram channel or chat.",
+     "desc_hi": "Kisi bhi channel/chat ke stats dekho.",
+     "free": "freemium",
+     "official": false,
+     "tg_verified_badge": false,
+     "verified_at": "2026-11-03",
+     "notes": "Bot of the TGStat analytics service. Russian-first interface."
+    }
+   ]
+  }
+ ]
+}

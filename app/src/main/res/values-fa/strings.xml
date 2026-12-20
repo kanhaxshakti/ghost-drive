@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ghost Drive</string>
+    <string name="login_tagline">پیام‌های ذخیره‌شدهٔ Telegram شما، به‌عنوان فضای ابری نامحدود*</string>
+    <string name="login_connecting">در حال اتصال به Telegram…</string>
+    <string name="login_logging_out">در حال خروج…</string>
+    <string name="login_step1_title">مرحلهٔ ۱ · API ID و API Hash</string>
+    <string name="login_step1_help">راه‌اندازی یک‌باره:\n۱. روی دکمهٔ زیر بزنید تا my.telegram.org باز شود\n۲. شمارهٔ تلفن Telegram خود (با کد کشور) و کدی را که به اپ Telegram ارسال شده وارد کنید\n۳. روی \"API development tools\" بزنید\n۴. وارد کنید: App title: GhostDrive · Short name: ghostdrive · Platform: Android، سپس Create application را بزنید\n۵. \"App api_id\" و \"App api_hash\" را کپی کنید و اینجا جای‌گذاری کنید</string>
+    <string name="login_open_my_tg">باز کردن my.telegram.org</string>
+    <string name="login_keys_note">کلیدهای شما رمزگذاری‌شده و فقط روی همین گوشی می‌مانند. هرگز آن‌ها را با کسی به اشتراک نگذارید.</string>
+    <string name="login_continue">ادامه</string>
+    <string name="login_step2_title">مرحلهٔ ۲ · شمارهٔ تلفن Telegram</string>
+    <string name="login_step2_help">شمارهٔ تلفن Telegram خود را با کد کشور وارد کنید.</string>
+    <string name="login_send_code">ارسال کد</string>
+    <string name="login_step3_title">مرحلهٔ ۳ · کد تأیید</string>
+    <string name="login_otp_via_app">کد ورود به اپ Telegram شما (در گفتگوی \"Telegram\") ارسال شد، نه از طریق پیامک.</string>
+    <string name="login_otp_via_sms">کد ورود با پیامک به %1$s ارسال شد.</string>
+    <string name="login_change_number">تغییر شماره</string>
+    <string name="login_verify">تأیید</string>
+    <string name="login_2fa_title">تأیید دومرحله‌ای</string>
+    <string name="login_2fa_help">رمز تأیید دومرحله‌ای Telegram خود را وارد کنید.</string>
+    <string name="login_btn">ورود</string>
+    <string name="login_change_keys">تغییر API ID / Hash</string>
+    <string name="login_no_account_title">حساب پیدا نشد</string>
+    <string name="login_no_account_body">هیچ حساب Telegram برای این شماره وجود ندارد. لطفاً ابتدا در اپ رسمی Telegram ثبت‌نام کنید.</string>
+
+    <string name="search_in_drive">جستجو در Drive</string>
+    <string name="tab_home">خانه</string>
+    <string name="tab_starred">ستاره‌دار</string>
+    <string name="tab_photos">عکس‌ها</string>
+    <string name="tab_files">فایل‌ها</string>
+    <string name="fab_new">جدید</string>
+    <string name="recent_title">اخیر</string>
+    <string name="my_drive">Drive من</string>
+    <string name="storage_used_unlimited">استفاده‌شده: %1$s · تقریباً نامحدود*</string>
+    <string name="storage_limit_note">فضای ذخیره‌سازی روی Telegram است که محدودیت ثابتی اعلام نکرده؛ قوانین Telegram اعمال می‌شود. حداکثر حجم هر فایل 2 GB (با Telegram Premium: 4 GB).</string>
+    <string name="storage_files_sub">%1$d فایل · پیام‌های ذخیره‌شدهٔ Telegram</string>
+    <string name="sync_running">در حال همگام‌سازی پیام‌های ذخیره‌شده… %1$d فایل</string>
+    <string name="sync_error">خطای همگام‌سازی: %1$s</string>
+    <string name="retry">تلاش دوباره</string>
+
+    <string name="empty_home_title">Drive خالی است</string>
+    <string name="empty_home_sub">برای بارگذاری فایل روی + جدید بزنید.\nفایل‌های پیام‌های ذخیره‌شدهٔ Telegram شما به‌طور خودکار اینجا نمایش داده می‌شوند.</string>
+    <string name="empty_starred_title">هیچ مورد ستاره‌داری وجود ندارد</string>
+    <string name="empty_starred_sub">برای ستاره‌دار کردن هر فایل یا پوشه از منوی ⋮ آن استفاده کنید</string>
+    <string name="empty_photos_title">عکس یا ویدیویی وجود ندارد</string>
+    <string name="empty_photos_sub">عکس‌ها و ویدیوهای پیام‌های ذخیره‌شده اینجا نمایش داده می‌شوند</string>
+    <string name="empty_folder_title">پوشه خالی است</string>
+    <string name="empty_folder_sub">برای بارگذاری فایل یا ساختن پوشه روی + جدید بزنید</string>
+    <string name="empty_search_title">جستجو در Drive</string>
+    <string name="empty_search_sub">نام فایل یا توضیح آن را بنویسید</string>
+    <string name="empty_no_results">نتیجه‌ای پیدا نشد</string>
+
+    <string name="sort_date">جدیدترین اول</string>
+    <string name="sort_name">نام</string>
+    <string name="sort_size">بزرگ‌ترین اول</string>
+    <string name="sort_my_order">ترتیب من</string>
+    <string name="filter_all">همه</string>
+    <string name="filter_photos">عکس‌ها</string>
+    <string name="filter_videos">ویدیوها</string>
+    <string name="filter_docs">اسناد</string>
+    <string name="filter_audio">صوتی</string>
+    <string name="filter_apps">فایل‌های APK</string>
+    <string name="filter_other">سایر</string>
+
+    <string name="action_open">باز کردن در برنامه</string>
+    <string name="action_share">اشتراک‌گذاری</string>
+    <string name="action_download">دانلود در گالری / گوشی</string>
+    <string name="action_star_add">افزودن به ستاره‌دارها</string>
+    <string name="action_star_remove">حذف ستاره</string>
+    <string name="action_rename">تغییر نام</string>
+    <string name="action_move">انتقال</string>
+    <string name="action_move_up">انتقال به بالا</string>
+    <string name="action_move_down">انتقال به پایین</string>
+    <string name="action_details">جزئیات</string>
+    <string name="action_delete">حذف</string>
+
+    <string name="settings_title">تنظیمات</string>
+    <string name="settings_language">زبان</string>
+    <string name="lang_hinglish">Hinglish</string>
+    <string name="lang_english">English</string>
+    <string name="lang_hindi">हिंदी (Hindi)</string>
+    <string name="settings_theme">پوسته</string>
+    <string name="theme_system">پیش‌فرض سیستم</string>
+    <string name="theme_light">روشن</string>
+    <string name="theme_dark">تیره</string>
+    <string name="settings_stream_cache">پخش و حافظهٔ موقت</string>
+    <string name="settings_cache_status">حافظهٔ موقت: %1$s · پاک کردن</string>
+    <string name="settings_cache_cap">سقف حافظهٔ موقت پخش: %1$d MB</string>
+    <string name="settings_auto_backup">پشتیبان‌گیری خودکار دوربین</string>
+    <string name="settings_auto_backup_title">بارگذاری خودکار عکس‌ها و ویدیوهای جدید دوربین</string>
+    <string name="settings_auto_backup_sub">موارد جدید DCIM/Camera در \"Camera Backup\" پشتیبان‌گیری می‌شوند</string>
+    <string name="settings_wifi_only">فقط با Wi-Fi</string>
+    <string name="settings_ai_section">Ghost AI (روی دستگاه)</string>
+    <string name="settings_ai_url_label">نشانی مستقیم مدل هوش مصنوعی (.task)</string>
+    <string name="settings_how_it_works">نحوهٔ کار</string>
+    <string name="settings_how_it_works_body">• همهٔ فایل‌ها در پیام‌های ذخیره‌شدهٔ شما روی فضای ابری نامحدود* Telegram نگهداری می‌شوند (*محدودیت‌های Telegram اعمال می‌شود).\n• ویدیوها و فایل‌های صوتی مثل YouTube فوراً پخش می‌شوند، بدون انتظار برای دانلود کامل.\n• حافظهٔ موقت پخش سقف مشخصی دارد و خودکار پاک می‌شود تا فضای ذخیره‌سازی هرگز پر نشود.\n• پوشه‌ها، ترتیب دلخواه، فهرست‌های پخش، نشانک‌ها و ستاره‌ها در \"ghostdrive-index\" ذخیره می‌شوند.\n• دستیار هوش مصنوعی آفلاین کاملاً روی دستگاه اجرا می‌شود — هیچ داده‌ای هرگز از گوشی شما خارج نمی‌شود.</string>
+    <string name="settings_logout">خروج از حساب</string>
+
+    <string name="ai_title">Ghost AI (دستیار آفلاین)</string>
+    <string name="ai_download_prompt">دانلود مدل هوش مصنوعی (~550 MB)</string>
+    <string name="ai_download_desc">Ghost AI کاملاً آفلاین روی گوشی شما اجرا می‌شود. دانلود قابل ادامه است.</string>
+    <string name="ai_ask_hint">دربارهٔ Drive خود یا نحوهٔ استفاده از برنامه بپرسید…</string>
+
+    <!-- v2.3 video quality -->
+    <string name="rend_phase_download">در حال دریافت فایل اصلی</string>
+    <string name="rend_err_login">وارد Telegram نشده‌اید</string>
+    <string name="rend_err_gone">ویدیو پیدا نشد</string>
+    <string name="rend_err_read">خواندن ویدیو ممکن نشد</string>
+    <string name="action_edit">ویرایش</string>
+    <string name="ai_writing">هوش مصنوعی در حال نوشتن است…</string>
+    <string name="ai_done">Ghost AI پاسخ داد</string>
+    <string name="ai_no_answer">پاسخی دریافت نشد — لطفاً دوباره بپرسید.</string>
+    <string name="edit_phase_waiting">در حال آماده‌سازی ویرایش</string>
+    <string name="edit_phase_editing">در حال ویرایش</string>
+    <string name="edit_phase_model">در حال دانلود مدل</string>
+    <string name="edit_done_title">ویرایش انجام شد ✓</string>
+    <string name="edit_done_text">%1$s در حال بارگذاری است (نسخهٔ اصلی حفظ شد)</string>
+    <string name="edit_failed_title">ویرایش ناموفق بود</string>
+    <string name="ai_new_chat">گفتگوی جدید</string>
+    <string name="ai_history">تاریخچهٔ گفتگوها</string>
+    <string name="ai_rename_chat">تغییر نام</string>
+    <string name="ai_delete_chat">حذف گفتگو</string>
+    <string name="ai_model_fast">Light (1.6 GB، برای همهٔ گوشی‌ها)</string>
+    <string name="ai_model_better">Smart (3.1 GB، RAM 6GB+، عکس‌ها را هم می‌فهمد)</string>
+    <string name="ai_confirm">بله، انجام بده</string>
+    <string name="settings_ai_fast_url">نشانی مدل Light (خالی = داخلی)</string>
+    <string name="settings_ai_better_url">نشانی مدل Smart (خالی = داخلی)</string>
+    <string name="editor_title_photo">ویرایش عکس</string>
+    <string name="editor_title_video">ویرایش ویدیو</string>
+    <string name="editor_save">ذخیره به‌عنوان فایل جدید</string>
+    <string name="editor_saving">در حال ذخیره…</string>
+    <string name="editor_queued">در پس‌زمینه شروع شد — بخش انتقال‌ها را ببینید</string>
+    <string name="ai_more">بیشتر</string>
+    <string name="ai_show_all">نمایش همه</string>
+    <string name="tamper_title">این نسخهٔ رسمی Ghost Drive نیست</string>
+    <string name="tamper_body">این نسخه را شخص دیگری تغییر داده یا دوباره امضا کرده است. برنامهٔ رسمی را از صفحهٔ اینستاگرام Cloud Ghost (@offical_ghost_drive) نصب کنید. اطلاعات شما امن است.</string>
+    <string name="tamper_close">بستن</string>
+
+    <string name="settings_search">جستجو در تنظیمات</string>
+    <string name="set_sec_account">حساب</string>
+    <string name="set_sec_appearance">ظاهر</string>
+    <string name="set_sec_language">زبان</string>
+    <string name="set_sec_ai">Ghost AI</string>
+    <string name="set_sec_player">Ghost Player</string>
+    <string name="set_sec_editing">ویرایش</string>
+    <string name="set_sec_uploads">بارگذاری و دانلود</string>
+    <string name="set_sec_storage">فضای ذخیره‌سازی و حافظهٔ موقت</string>
+    <string name="set_sec_notifications">اعلان‌ها</string>
+    <string name="set_sec_privacy">حریم خصوصی و قفل برنامه</string>
+    <string name="set_sec_about">درباره</string>
+    <string name="set_app_language">زبان برنامه</string>
+    <string name="set_no_results">تنظیماتی مطابق پیدا نشد</string>
+    <string name="set_app_locked">Ghost Drive قفل است</string>
+    <string name="set_unlock">باز کردن قفل</string>
+    <string name="set_wrong_pin">PIN اشتباه است</string>
+    <string name="set_lang_international">بین‌المللی</string>
+
+    <!-- v2.7.3 Show in Telegram -->
+    <string name="action_show_in_telegram">نمایش در Telegram</string>
+    <string name="action_private_link">اشتراک‌گذاری پیوند</string>
+    <string name="tg_show_not_installed">برنامهٔ Telegram نصب نیست</string>
+    <string name="tg_show_chat_only">پیام‌های ذخیره‌شده باز شد (رفتن به همین فایل ممکن نشد)</string>
+    <string name="tg_show_still_uploading">این فایل هنوز در حال بارگذاری است؛ پیام‌های ذخیره‌شده باز شد</string>
+    <string name="tg_show_not_ready">Telegram هنوز در حال اتصال است، چند لحظهٔ دیگر دوباره امتحان کنید</string>
+</resources>

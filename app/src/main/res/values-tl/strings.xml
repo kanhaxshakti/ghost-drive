@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ghost Drive</string>
+    <string name="login_tagline">Ang iyong Telegram Saved Messages bilang Unlimited* na Cloud Drive</string>
+    <string name="login_connecting">Kumokonekta sa Telegram…</string>
+    <string name="login_logging_out">Nagla-log out…</string>
+    <string name="login_step1_title">Hakbang 1 · API ID at API Hash</string>
+    <string name="login_step1_help">Isang beses lang na setup:\n1. I-tap ang button sa ibaba para buksan ang my.telegram.org\n2. Ilagay ang iyong Telegram phone number (kasama ang country code) at ang code na ipinadala sa iyong Telegram app\n3. I-tap ang \"API development tools\"\n4. App title: GhostDrive · Short name: ghostdrive · Platform: Android → Create application\n5. Kopyahin ang \"App api_id\" at \"App api_hash\" at i-paste dito</string>
+    <string name="login_open_my_tg">Buksan ang my.telegram.org</string>
+    <string name="login_keys_note">Naka-encrypt ang iyong mga key at nasa phone na ito lang. Huwag itong ibahagi kahit kanino.</string>
+    <string name="login_continue">Magpatuloy</string>
+    <string name="login_step2_title">Hakbang 2 · Telegram Phone Number</string>
+    <string name="login_step2_help">Ilagay ang iyong Telegram phone number kasama ang country code.</string>
+    <string name="login_send_code">Ipadala ang Code</string>
+    <string name="login_step3_title">Hakbang 3 · Verification Code</string>
+    <string name="login_otp_via_app">Ipinadala ang login code sa iyong Telegram app (sa \"Telegram\" chat), hindi sa SMS.</string>
+    <string name="login_otp_via_sms">Ipinadala ang login code sa pamamagitan ng SMS sa %1$s.</string>
+    <string name="login_change_number">Palitan ang number</string>
+    <string name="login_verify">I-verify</string>
+    <string name="login_2fa_title">2-Step Verification</string>
+    <string name="login_2fa_help">Ilagay ang iyong Telegram 2-step verification password.</string>
+    <string name="login_btn">Mag-log In</string>
+    <string name="login_change_keys">Palitan ang API ID / Hash</string>
+    <string name="login_no_account_title">Hindi Nahanap ang Account</string>
+    <string name="login_no_account_body">Walang Telegram account para sa number na ito. Mag-sign up muna sa opisyal na Telegram app.</string>
+
+    <string name="search_in_drive">Maghanap sa Drive</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_starred">May Star</string>
+    <string name="tab_photos">Mga Larawan</string>
+    <string name="tab_files">Mga File</string>
+    <string name="fab_new">Bago</string>
+    <string name="recent_title">Kamakailan</string>
+    <string name="my_drive">Aking Drive</string>
+    <string name="storage_used_unlimited">Nagamit: %1$s · Halos unlimited*</string>
+    <string name="storage_limit_note">Nasa Telegram ang storage, na walang itinakdang fixed na limit; sinusunod ang mga patakaran ng Telegram. Max na 2 GB bawat file (Telegram Premium: 4 GB).</string>
+    <string name="storage_files_sub">%1$d file · Telegram Saved Messages</string>
+    <string name="sync_running">Sini-sync ang Saved Messages… %1$d file</string>
+    <string name="sync_error">Error sa pag-sync: %1$s</string>
+    <string name="retry">Subukan ulit</string>
+
+    <string name="empty_home_title">Walang Laman ang Drive</string>
+    <string name="empty_home_sub">I-tap ang + Bago para mag-upload ng mga file.\nAwtomatikong lalabas dito ang mga file sa iyong Telegram Saved Messages.</string>
+    <string name="empty_starred_title">Walang Item na May Star</string>
+    <string name="empty_starred_sub">Gamitin ang ⋮ menu sa anumang file o folder para lagyan ito ng star</string>
+    <string name="empty_photos_title">Walang Larawan o Video</string>
+    <string name="empty_photos_sub">Lalabas dito ang mga larawan at video mula sa Saved Messages</string>
+    <string name="empty_folder_title">Walang Laman ang Folder</string>
+    <string name="empty_folder_sub">I-tap ang + Bago para mag-upload ng mga file o gumawa ng folder</string>
+    <string name="empty_search_title">Maghanap sa Drive</string>
+    <string name="empty_search_sub">I-type ang pangalan ng file o caption</string>
+    <string name="empty_no_results">Walang nahanap na resulta</string>
+
+    <string name="sort_date">Pinakabago muna</string>
+    <string name="sort_name">Pangalan</string>
+    <string name="sort_size">Pinakamalaki muna</string>
+    <string name="sort_my_order">Sarili kong ayos</string>
+    <string name="filter_all">Lahat</string>
+    <string name="filter_photos">Mga Larawan</string>
+    <string name="filter_videos">Mga Video</string>
+    <string name="filter_docs">Mga Dokumento</string>
+    <string name="filter_audio">Audio</string>
+    <string name="filter_apps">Mga APK</string>
+    <string name="filter_other">Iba pa</string>
+
+    <string name="action_open">Buksan sa App</string>
+    <string name="action_share">Ibahagi</string>
+    <string name="action_download">I-download sa Gallery / Phone</string>
+    <string name="action_star_add">Lagyan ng star</string>
+    <string name="action_star_remove">Alisin ang star</string>
+    <string name="action_rename">Palitan ang pangalan</string>
+    <string name="action_move">Ilipat</string>
+    <string name="action_move_up">Ilipat pataas</string>
+    <string name="action_move_down">Ilipat pababa</string>
+    <string name="action_details">Mga Detalye</string>
+    <string name="action_delete">I-delete</string>
+
+    <string name="settings_title">Mga Setting</string>
+    <string name="settings_language">Wika</string>
+    <string name="lang_hinglish">Hinglish</string>
+    <string name="lang_english">English</string>
+    <string name="lang_hindi">हिंदी (Hindi)</string>
+    <string name="settings_theme">Tema</string>
+    <string name="theme_system">Default ng system</string>
+    <string name="theme_light">Maliwanag</string>
+    <string name="theme_dark">Madilim</string>
+    <string name="settings_stream_cache">Streaming &amp; Cache</string>
+    <string name="settings_cache_status">Cache: %1$s · I-clear</string>
+    <string name="settings_cache_cap">Limit ng stream cache: %1$d MB</string>
+    <string name="settings_auto_backup">Auto-backup ng camera</string>
+    <string name="settings_auto_backup_title">Awtomatikong i-upload ang mga bagong larawan &amp; video sa camera</string>
+    <string name="settings_auto_backup_sub">Naba-back up sa \"Camera Backup\" ang mga bagong item sa DCIM/Camera</string>
+    <string name="settings_wifi_only">Wi-Fi lang</string>
+    <string name="settings_ai_section">Ghost AI (on-device)</string>
+    <string name="settings_ai_url_label">Direct URL ng AI model (.task)</string>
+    <string name="settings_how_it_works">Paano ito gumagana</string>
+    <string name="settings_how_it_works_body">• Lahat ng file ay nasa iyong Telegram Saved Messages sa unlimited* cloud ng Telegram (*may mga limit pa rin ang Telegram).\n• Agad nagi-stream ang mga video at audio na parang YouTube, hindi na kailangang hintayin ang buong download.\n• May limit ang pansamantalang stream cache at awtomatiko itong nililinis kaya hindi mapupuno ang storage.\n• Naka-save sa \"ghostdrive-index\" ang mga folder, custom na ayos, playlist, bookmark, at star.\n• Ang Offline AI Assistant ay tumatakbo nang buo sa device — walang data na lumalabas sa iyong phone.</string>
+    <string name="settings_logout">Mag-log Out</string>
+
+    <string name="ai_title">Ghost AI (Offline Assistant)</string>
+    <string name="ai_download_prompt">I-download ang AI model (~550 MB)</string>
+    <string name="ai_download_desc">Tumatakbo ang Ghost AI nang buong offline sa iyong phone. Puwedeng ituloy ang download kapag naputol.</string>
+    <string name="ai_ask_hint">Magtanong tungkol sa iyong Drive o kung paano gamitin ang app…</string>
+
+    <!-- v2.3 video quality -->
+    <string name="rend_phase_download">Kinukuha ang original</string>
+    <string name="rend_err_login">Hindi naka-log in sa Telegram</string>
+    <string name="rend_err_gone">Hindi nahanap ang video</string>
+    <string name="rend_err_read">Hindi mabasa ang video</string>
+    <string name="action_edit">I-edit</string>
+    <string name="ai_writing">Nagsusulat ang AI…</string>
+    <string name="ai_done">Sumagot na ang Ghost AI</string>
+    <string name="ai_no_answer">Walang dumating na sagot — pakitanong ulit.</string>
+    <string name="edit_phase_waiting">Inihahanda ang edit</string>
+    <string name="edit_phase_editing">Ine-edit</string>
+    <string name="edit_phase_model">Dina-download ang model</string>
+    <string name="edit_done_title">Tapos na ang edit ✓</string>
+    <string name="edit_done_text">Ina-upload ang %1$s (naka-save pa rin ang original)</string>
+    <string name="edit_failed_title">Hindi natuloy ang edit</string>
+    <string name="ai_new_chat">Bagong chat</string>
+    <string name="ai_history">History ng chat</string>
+    <string name="ai_rename_chat">Palitan ang pangalan</string>
+    <string name="ai_delete_chat">I-delete ang chat</string>
+    <string name="ai_model_fast">Light (1.6 GB, kahit anong phone)</string>
+    <string name="ai_model_better">Smart (3.1 GB, 6GB+ RAM, nakakaintindi ng larawan)</string>
+    <string name="ai_confirm">Oo, gawin na</string>
+    <string name="settings_ai_fast_url">URL ng Light model (blangko = built-in)</string>
+    <string name="settings_ai_better_url">URL ng Smart model (blangko = built-in)</string>
+    <string name="editor_title_photo">I-edit ang larawan</string>
+    <string name="editor_title_video">I-edit ang video</string>
+    <string name="editor_save">I-save bilang bagong file</string>
+    <string name="editor_saving">Sine-save…</string>
+    <string name="editor_queued">Nagsimula sa background — tingnan sa Transfers</string>
+    <string name="ai_more">Higit pa</string>
+    <string name="ai_show_all">Ipakita lahat</string>
+    <string name="tamper_title">Hindi ito ang opisyal na bersyon ng Ghost Drive</string>
+    <string name="tamper_body">Binago o muling pinirmahan ng ibang tao ang kopyang ito. I-install ang opisyal na app mula sa Instagram page ng Cloud Ghost (@offical_ghost_drive). Ligtas ang iyong data.</string>
+    <string name="tamper_close">Isara</string>
+
+    <string name="settings_search">Maghanap sa mga setting</string>
+    <string name="set_sec_account">Account</string>
+    <string name="set_sec_appearance">Hitsura</string>
+    <string name="set_sec_language">Wika</string>
+    <string name="set_sec_ai">Ghost AI</string>
+    <string name="set_sec_player">Ghost Player</string>
+    <string name="set_sec_editing">Pag-edit</string>
+    <string name="set_sec_uploads">Mga upload at download</string>
+    <string name="set_sec_storage">Storage at cache</string>
+    <string name="set_sec_notifications">Mga Notification</string>
+    <string name="set_sec_privacy">Privacy at app lock</string>
+    <string name="set_sec_about">Tungkol sa app</string>
+    <string name="set_app_language">Wika ng app</string>
+    <string name="set_no_results">Walang tugmang setting</string>
+    <string name="set_app_locked">Naka-lock ang Ghost Drive</string>
+    <string name="set_unlock">I-unlock</string>
+    <string name="set_wrong_pin">Maling PIN</string>
+    <string name="set_lang_international">International</string>
+
+    <!-- v2.7.3 Show in Telegram -->
+    <string name="action_show_in_telegram">Ipakita sa Telegram</string>
+    <string name="action_private_link">Ibahagi ang link</string>
+    <string name="tg_show_not_installed">Hindi naka-install ang Telegram app</string>
+    <string name="tg_show_chat_only">Nabuksan ang Saved Messages (hindi direktang mapuntahan ang file na ito)</string>
+    <string name="tg_show_still_uploading">Ina-upload pa ang file na ito, binuksan ang Saved Messages</string>
+    <string name="tg_show_not_ready">Kumokonekta pa ang Telegram, subukan ulit maya-maya</string>
+</resources>

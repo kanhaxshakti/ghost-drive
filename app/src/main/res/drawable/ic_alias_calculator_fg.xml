@@ -1,0 +1,8 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- calculator body, display bar and keys, centered in the safe zone -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M36,26h36a6,6 0 0 1 6,6v44a6,6 0 0 1 -6,6h-36a6,6 0 0 1 -6,-6v-44a6,6 0 0 1 6,-6z" />
+    <path android:fillColor="#546E7A"
+        android:pathData="M38,34h32v10h-32z M38,52h8v8h-8z M50,52h8v8h-8z M62,52h8v8h-8z M38,64h8v8h-8z M50,64h8v8h-8z M62,64h8v8h-8z" />
+</vector>

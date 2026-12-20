@@ -1,0 +1,28 @@
+Ghost Drive
+Copyright 2026 Cloud Ghost
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product includes software developed by third parties:
+
+- TDLib (Telegram Database Library), Telegram FZ-LLC - Apache License 2.0
+  https://github.com/tdlib/td  (Android build distributed via com.github.tdlibx:td)
+- AndroidX libraries, including Media3/ExoPlayer - Apache License 2.0, Copyright The Android Open Source Project
+- adblock-rust, Brave Software - Mozilla Public License 2.0
+  https://github.com/brave/adblock-rust  (used through the native engine in native/)
+- sherpa-onnx - Apache License 2.0, https://github.com/k2-fsa/sherpa-onnx
+- ONNX Runtime - MIT License, Copyright Microsoft Corporation
+- PDFBox-Android - Apache License 2.0, Copyright Tom Roush
+- Bouncy Castle - MIT-style license, Copyright The Legion of the Bouncy Castle
+- MediaPipe (tasks-genai, tasks-core) - Apache License 2.0, Copyright Google LLC
+- TensorFlow Lite - Apache License 2.0, Copyright The TensorFlow Authors
+- OkHttp - Apache License 2.0, Copyright Square, Inc.
+- Kotlin, kotlinx.coroutines, kotlinx.serialization - Apache License 2.0, Copyright JetBrains s.r.o.
+- Apache Commons Compress, Apache Commons IO - Apache License 2.0, Copyright The Apache Software Foundation
+- Supertonic 3 and the bundled voice archive - see app/src/main/assets/legal/ for their license files
+
+Full license texts for several of these components are bundled in
+app/src/main/assets/legal/ and app/src/main/assets/licenses/.
+
+Ghost Drive is an independent project. It is not affiliated with, endorsed by,
+or supported by Telegram, Google, or any of the projects listed above.

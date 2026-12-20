@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v2.7 Ghost Player icon: the Ghost Drive ghost holding a play triangle (brand colours, no third-party logo) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFFFFFF" android:pathData="M32,50 A22,22 0 0,1 76,50 L76,78 L68.7,72 L61.3,78 L54,72 L46.7,78 L39.3,72 L32,78 Z"/>
+    <path android:fillColor="#FF4A55D8" android:pathData="M42,44 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 Z M60,44 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 Z"/>
+    <path android:fillColor="#FFFFC857" android:pathData="M48,52 L48,68 L62,60 Z"/>
+</vector>

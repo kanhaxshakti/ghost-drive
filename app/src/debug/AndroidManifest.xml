@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- DEBUG BUILDS ONLY (never in the release APK): test harness used to check the Ghost AI chat with a real soft keyboard on an emulator. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <activity
+            android:name=".debugtools.ChatKeyboardHarnessActivity"
+            android:exported="true"
+            android:theme="@style/Theme.GhostDrive"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".debugtools.Playback77HarnessActivity"
+            android:exported="false"
+            android:supportsPictureInPicture="true"
+            android:configChanges="screenSize|smallestScreenSize|screenLayout|orientation|keyboardHidden"
+            android:theme="@style/Theme.GhostDrive" />
+    </application>
+</manifest>

@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ghost Drive</string>
+    <string name="login_tagline">आपका Telegram = आपकी असीमित* क्लाउड ड्राइव</string>
+    <string name="login_connecting">Telegram से जुड़ रहा है…</string>
+    <string name="login_logging_out">लॉगआउट हो रहा है…</string>
+    <string name="login_step1_title">चरण 1 · API ID और API Hash</string>
+    <string name="login_step1_help">यह केवल एक बार करना है:\n1. नीचे दिए बटन से my.telegram.org खोलें\n2. अपना Telegram नंबर (+91 के साथ) डालें और Telegram ऐप में आया कोड दर्ज करें\n3. \"API development tools\" पर टैप करें\n4. App title: GhostDrive · Short name: ghostdrive · Platform: Android → Create application\n5. \"App api_id\" और \"App api_hash\" कॉपी करके यहाँ पेस्ट करें</string>
+    <string name="login_open_my_tg">my.telegram.org खोलें</string>
+    <string name="login_keys_note">ये कुंजियाँ केवल आपके फ़ोन में एन्क्रिप्टेड सुरक्षित रहती हैं। किसी के साथ साझा न करें।</string>
+    <string name="login_continue">आगे बढ़ें</string>
+    <string name="login_step2_title">चरण 2 · Telegram फ़ोन नंबर</string>
+    <string name="login_step2_help">अपना Telegram फ़ोन नंबर देश कोड (+91) के साथ दर्ज करें।</string>
+    <string name="login_send_code">कोड भेजें</string>
+    <string name="login_step3_title">चरण 3 · सत्यापन कोड</string>
+    <string name="login_otp_via_app">कोड आपके Telegram ऐप में (\"Telegram\" चैट में) आया है, SMS में नहीं।</string>
+    <string name="login_otp_via_sms">कोड SMS द्वारा %1$s पर भेजा गया है।</string>
+    <string name="login_change_number">नंबर बदलें</string>
+    <string name="login_verify">सत्यापित करें</string>
+    <string name="login_2fa_title">दो-चरणीय सत्यापन (2FA)</string>
+    <string name="login_2fa_help">आपके Telegram खाते पर पासवर्ड लगा है। कृपया पासवर्ड दर्ज करें।</string>
+    <string name="login_btn">लॉगिन करें</string>
+    <string name="login_change_keys">API ID / Hash बदलें</string>
+    <string name="login_no_account_title">खाता नहीं मिला</string>
+    <string name="login_no_account_body">इस नंबर पर Telegram खाता नहीं है। कृपया पहले आधिकारिक Telegram ऐप में खाता बनाएँ।</string>
+
+    <string name="search_in_drive">Ghost Drive में खोजें</string>
+    <string name="tab_home">होम</string>
+    <string name="tab_starred">स्टार किए गए</string>
+    <string name="tab_photos">फ़ोटो</string>
+    <string name="tab_files">फ़ाइलें</string>
+    <string name="fab_new">नया</string>
+    <string name="recent_title">हाल ही में</string>
+    <string name="my_drive">मेरी ड्राइव</string>
+    <string name="storage_used_unlimited">उपयोग: %1$s · लगभग असीमित*</string>
+    <string name="storage_limit_note">स्टोरेज Telegram का है, कोई तय सीमा नहीं बताई गई; Telegram के नियम लागू। एक फ़ाइल अधिकतम 2 GB (Telegram Premium 4 GB)।</string>
+    <string name="storage_files_sub">%1$d फ़ाइलें · Telegram Saved Messages</string>
+    <string name="sync_running">Saved Messages सिंक हो रहा है… %1$d फ़ाइलें</string>
+    <string name="sync_error">सिंक त्रुटि: %1$s</string>
+    <string name="retry">पुनः प्रयास करें</string>
+
+    <string name="empty_home_title">अभी खाली है</string>
+    <string name="empty_home_sub">+ नया दबाएँ और फ़ाइलें अपलोड करें।\nSaved Messages की फ़ाइलें यहाँ अपने-आप दिखेंगी।</string>
+    <string name="empty_starred_title">कोई स्टार फ़ाइल नहीं</string>
+    <string name="empty_starred_sub">फ़ाइल के ⋮ मेनू से स्टार करें</string>
+    <string name="empty_photos_title">कोई फ़ोटो या वीडियो नहीं</string>
+    <string name="empty_photos_sub">Saved Messages के फ़ोटो और वीडियो यहाँ दिखेंगे</string>
+    <string name="empty_folder_title">फ़ोल्डर खाली है</string>
+    <string name="empty_folder_sub">+ नया से फ़ाइलें अपलोड करें या नया फ़ोल्डर बनाएँ</string>
+    <string name="empty_search_title">Ghost Drive में खोजें</string>
+    <string name="empty_search_sub">फ़ाइल का नाम या विवरण लिखें</string>
+    <string name="empty_no_results">कोई परिणाम नहीं मिला</string>
+
+    <string name="sort_date">सबसे नए पहले</string>
+    <string name="sort_name">नाम के अनुसार</string>
+    <string name="sort_size">सबसे बड़े पहले</string>
+    <string name="sort_my_order">मेरा क्रम</string>
+    <string name="filter_all">सभी</string>
+    <string name="filter_photos">फ़ोटो</string>
+    <string name="filter_videos">वीडियो</string>
+    <string name="filter_docs">दस्तावेज़</string>
+    <string name="filter_audio">ऑडियो</string>
+    <string name="filter_apps">APK</string>
+    <string name="filter_other">अन्य</string>
+
+    <string name="action_open">खोलें (ऐप के अंदर)</string>
+    <string name="action_share">साझा करें</string>
+    <string name="action_download">डाउनलोड (गैलरी / फ़ोन में सहेजें)</string>
+    <string name="action_star_add">स्टार करें</string>
+    <string name="action_star_remove">स्टार हटाएँ</string>
+    <string name="action_rename">नाम बदलें</string>
+    <string name="action_move">स्थानांतरित करें</string>
+    <string name="action_move_up">ऊपर ले जाएँ</string>
+    <string name="action_move_down">नीचे ले जाएँ</string>
+    <string name="action_details">विवरण</string>
+    <string name="action_delete">हटाएँ</string>
+
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="settings_language">भाषा (Language)</string>
+    <string name="lang_hinglish">Hinglish</string>
+    <string name="lang_english">English</string>
+    <string name="lang_hindi">हिंदी (Hindi)</string>
+    <string name="settings_theme">थीम</string>
+    <string name="theme_system">सिस्टम</string>
+    <string name="theme_light">हल्का (Light)</string>
+    <string name="theme_dark">गहरा (Dark)</string>
+    <string name="settings_stream_cache">स्ट्रीमिंग और कैश</string>
+    <string name="settings_cache_status">कैश: %1$s · साफ़ करें</string>
+    <string name="settings_cache_cap">स्ट्रीम कैश सीमा: %1$d MB</string>
+    <string name="settings_auto_backup">कैमरा ऑटो-बैकअप</string>
+    <string name="settings_auto_backup_title">नई कैमरा फ़ोटो और वीडियो अपने-आप अपलोड करें</string>
+    <string name="settings_auto_backup_sub">DCIM/Camera की नई फ़ोटो \"Camera Backup\" फ़ोल्डर में जाएँगी</string>
+    <string name="settings_wifi_only">केवल Wi-Fi पर</string>
+    <string name="settings_ai_section">Ghost AI (फ़ोन पर)</string>
+    <string name="settings_ai_url_label">Ghost AI मॉडल सीधा URL (.task)</string>
+    <string name="settings_how_it_works">यह कैसे काम करता है</string>
+    <string name="settings_how_it_works_body">• सारी फ़ाइलें आपके Telegram Saved Messages के असीमित क्लाउड में रहती हैं।\n• वीडियो और ऑडियो बिना पूरा डाउनलोड किए तुरंत स्ट्रीम होते हैं।\n• स्ट्रीम कैश अपने-आप साफ़ होता है ताकि फ़ोन की स्टोरेज कभी न भरे।\n• फ़ोल्डर, मेरा क्रम, बुकमार्क और स्टार \"ghostdrive-index\" में सुरक्षित होते हैं।\n• Ghost AI असिस्टेंट आपके फ़ोन पर सुरक्षित रूप से चलता है।</string>
+    <string name="settings_logout">लॉगआउट</string>
+
+    <string name="ai_title">Ghost AI</string>
+    <string name="ai_download_prompt">Ghost AI मॉडल डाउनलोड करें (~550 MB)</string>
+    <string name="ai_download_desc">Ghost AI आपके फ़ोन पर बिना इंटरनेट के ऑफ़लाइन चलता है।</string>
+    <string name="ai_ask_hint">अपने Ghost Drive या ऐप के बारे में पूछें…</string>
+
+    <string name="rend_phase_download">मूल फ़ाइल ला रहा है</string>
+    <string name="rend_err_login">Telegram में लॉगिन नहीं है</string>
+    <string name="rend_err_gone">वीडियो नहीं मिला</string>
+    <string name="rend_err_read">वीडियो पढ़ नहीं पाया</string>
+    <string name="action_edit">संपादित करें</string>
+    <string name="ai_writing">Ghost AI लिख रहा है…</string>
+    <string name="ai_done">Ghost AI का जवाब तैयार</string>
+    <string name="ai_no_answer">जवाब नहीं बन पाया, कृपया फिर पूछें।</string>
+    <string name="edit_phase_waiting">संपादन की तैयारी</string>
+    <string name="edit_phase_editing">संपादन हो रहा है</string>
+    <string name="edit_phase_model">मॉडल डाउनलोड हो रहा है</string>
+    <string name="edit_done_title">संपादन पूरा ✓</string>
+    <string name="edit_done_text">%1$s अपलोड हो रही है (मूल फ़ाइल सुरक्षित)</string>
+    <string name="edit_failed_title">संपादन विफल</string>
+    <string name="ai_new_chat">नई चैट</string>
+    <string name="ai_history">चैट इतिहास</string>
+    <string name="ai_rename_chat">नाम बदलें</string>
+    <string name="ai_delete_chat">चैट हटाएँ</string>
+    <string name="ai_model_fast">Light (1.6 GB, हर फ़ोन)</string>
+    <string name="ai_model_better">Smart (3.1 GB, 6GB+ RAM, फ़ोटो भी देखता है)</string>
+    <string name="ai_confirm">हाँ, करें</string>
+    <string name="settings_ai_fast_url">Light मॉडल URL (खाली = इनबिल्ट)</string>
+    <string name="settings_ai_better_url">Smart मॉडल URL (खाली = इनबिल्ट)</string>
+    <string name="editor_title_photo">फ़ोटो संपादन</string>
+    <string name="editor_title_video">वीडियो संपादन</string>
+    <string name="editor_save">नई फ़ाइल सहेजें</string>
+    <string name="editor_saving">सहेजा जा रहा है…</string>
+    <string name="editor_queued">बैकग्राउंड में शुरू — गतिविधि देखें</string>
+    <string name="ai_more">और दिखाएँ</string>
+    <string name="ai_show_all">सभी दिखाएँ</string>
+    <string name="tamper_title">यह Ghost Drive का आधिकारिक संस्करण नहीं है</string>
+    <string name="tamper_body">यह कॉपी बदली गई है या किसी और ने साइन की है। आधिकारिक ऐप Cloud Ghost (@offical_ghost_drive) के Instagram पेज से ही इंस्टॉल करें। आपका डेटा सुरक्षित है।</string>
+    <string name="tamper_close">बंद करें</string>
+
+    <string name="settings_search">सेटिंग्स में खोजें</string>
+    <string name="set_sec_account">खाता</string>
+    <string name="set_sec_appearance">रूप और थीम</string>
+    <string name="set_sec_language">भाषा</string>
+    <string name="set_sec_ai">Ghost AI</string>
+    <string name="set_sec_player">Ghost Player</string>
+    <string name="set_sec_editing">संपादन</string>
+    <string name="set_sec_uploads">अपलोड और डाउनलोड</string>
+    <string name="set_sec_storage">स्टोरेज और कैश</string>
+    <string name="set_sec_notifications">सूचनाएँ</string>
+    <string name="set_sec_privacy">गोपनीयता और ऐप लॉक</string>
+    <string name="set_sec_about">ऐप के बारे में</string>
+    <string name="set_app_language">ऐप की भाषा</string>
+    <string name="set_no_results">कोई सेटिंग नहीं मिली</string>
+    <string name="set_app_locked">Ghost Drive लॉक है</string>
+    <string name="set_unlock">अनलॉक करें</string>
+    <string name="set_lang_international">अंतरराष्ट्रीय</string>
+    <string name="set_wrong_pin">गलत PIN</string>
+
+    <string name="action_show_in_telegram">Telegram में दिखाएँ</string>
+    <string name="action_private_link">निजी लिंक साझा करें</string>
+    <string name="tg_show_not_installed">Telegram ऐप इंस्टॉल नहीं है</string>
+    <string name="tg_show_chat_only">Saved Messages खोल दिया (सीधे इस फ़ाइल तक नहीं जा पाए)</string>
+    <string name="tg_show_still_uploading">यह फ़ाइल अभी अपलोड हो रही है, Saved Messages खोल दिया</string>
+    <string name="tg_show_not_ready">Telegram अभी जुड़ रहा है, थोड़ी देर में फिर कोशिश करें</string>
+</resources>

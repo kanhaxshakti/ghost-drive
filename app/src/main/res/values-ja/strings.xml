@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ghost Drive</string>
+    <string name="login_tagline">Telegram の保存済みメッセージを容量無制限*のクラウドドライブに</string>
+    <string name="login_connecting">Telegram に接続中…</string>
+    <string name="login_logging_out">ログアウト中…</string>
+    <string name="login_step1_title">ステップ 1 · API ID と API Hash</string>
+    <string name="login_step1_help">初回のみの設定:\n1. 下のボタンをタップして my.telegram.org を開きます\n2. Telegram の電話番号（国番号付き）と、Telegram アプリに届いたコードを入力します\n3.「API development tools」をタップします\n4. App title: GhostDrive · Short name: ghostdrive · Platform: Android →「Create application」\n5.「App api_id」と「App api_hash」をコピーして、ここに貼り付けます</string>
+    <string name="login_open_my_tg">my.telegram.org を開く</string>
+    <string name="login_keys_note">キーは暗号化され、この端末内にのみ保存されます。絶対に他人と共有しないでください。</string>
+    <string name="login_continue">続行</string>
+    <string name="login_step2_title">ステップ 2 · Telegram の電話番号</string>
+    <string name="login_step2_help">Telegram の電話番号を国番号付きで入力してください。</string>
+    <string name="login_send_code">コードを送信</string>
+    <string name="login_step3_title">ステップ 3 · 確認コード</string>
+    <string name="login_otp_via_app">ログインコードは SMS ではなく、Telegram アプリ（「Telegram」チャット）に送信されました。</string>
+    <string name="login_otp_via_sms">ログインコードを SMS で %1$s に送信しました。</string>
+    <string name="login_change_number">電話番号を変更</string>
+    <string name="login_verify">確認</string>
+    <string name="login_2fa_title">2段階認証</string>
+    <string name="login_2fa_help">Telegram の2段階認証パスワードを入力してください。</string>
+    <string name="login_btn">ログイン</string>
+    <string name="login_change_keys">API ID / Hash を変更</string>
+    <string name="login_no_account_title">アカウントが見つかりません</string>
+    <string name="login_no_account_body">この番号の Telegram アカウントは存在しません。先に公式の Telegram アプリで登録してください。</string>
+
+    <string name="search_in_drive">ドライブ内を検索</string>
+    <string name="tab_home">ホーム</string>
+    <string name="tab_starred">スター付き</string>
+    <string name="tab_photos">写真</string>
+    <string name="tab_files">ファイル</string>
+    <string name="fab_new">新規</string>
+    <string name="recent_title">最近</string>
+    <string name="my_drive">マイドライブ</string>
+    <string name="storage_used_unlimited">使用量: %1$s · ほぼ無制限*</string>
+    <string name="storage_limit_note">保存先は Telegram で、固定の容量上限は定められていません（Telegram の規約が適用されます）。1ファイルの上限は 2 GB（Telegram Premium は 4 GB）です。</string>
+    <string name="storage_files_sub">%1$d 個のファイル · Telegram の保存済みメッセージ</string>
+    <string name="sync_running">保存済みメッセージを同期中… %1$d 個のファイル</string>
+    <string name="sync_error">同期エラー: %1$s</string>
+    <string name="retry">再試行</string>
+
+    <string name="empty_home_title">ドライブにファイルがありません</string>
+    <string name="empty_home_sub">「+ 新規」をタップしてファイルをアップロードできます。\nTelegram の保存済みメッセージにあるファイルは自動的にここに表示されます。</string>
+    <string name="empty_starred_title">スター付きのアイテムはありません</string>
+    <string name="empty_starred_sub">ファイルやフォルダの ⋮ メニューからスターを付けられます</string>
+    <string name="empty_photos_title">写真や動画はありません</string>
+    <string name="empty_photos_sub">保存済みメッセージの写真や動画がここに表示されます</string>
+    <string name="empty_folder_title">このフォルダは空です</string>
+    <string name="empty_folder_sub">「+ 新規」をタップして、ファイルをアップロードするかフォルダを作成します</string>
+    <string name="empty_search_title">ドライブ内を検索</string>
+    <string name="empty_search_sub">ファイル名またはキャプションを入力</string>
+    <string name="empty_no_results">結果が見つかりませんでした</string>
+
+    <string name="sort_date">新しい順</string>
+    <string name="sort_name">名前</string>
+    <string name="sort_size">サイズの大きい順</string>
+    <string name="sort_my_order">カスタム順</string>
+    <string name="filter_all">すべて</string>
+    <string name="filter_photos">写真</string>
+    <string name="filter_videos">動画</string>
+    <string name="filter_docs">ドキュメント</string>
+    <string name="filter_audio">オーディオ</string>
+    <string name="filter_apps">APK</string>
+    <string name="filter_other">その他</string>
+
+    <string name="action_open">アプリで開く</string>
+    <string name="action_share">共有</string>
+    <string name="action_download">ギャラリー / 端末にダウンロード</string>
+    <string name="action_star_add">スターを付ける</string>
+    <string name="action_star_remove">スターを外す</string>
+    <string name="action_rename">名前を変更</string>
+    <string name="action_move">移動</string>
+    <string name="action_move_up">上へ移動</string>
+    <string name="action_move_down">下へ移動</string>
+    <string name="action_details">詳細</string>
+    <string name="action_delete">削除</string>
+
+    <string name="settings_title">設定</string>
+    <string name="settings_language">言語</string>
+    <string name="lang_hinglish">Hinglish</string>
+    <string name="lang_english">English</string>
+    <string name="lang_hindi">हिंदी (Hindi)</string>
+    <string name="settings_theme">テーマ</string>
+    <string name="theme_system">システム設定</string>
+    <string name="theme_light">ライト</string>
+    <string name="theme_dark">ダーク</string>
+    <string name="settings_stream_cache">ストリーミングとキャッシュ</string>
+    <string name="settings_cache_status">キャッシュ: %1$s · 消去</string>
+    <string name="settings_cache_cap">ストリーミング キャッシュの上限: %1$d MB</string>
+    <string name="settings_auto_backup">カメラの自動バックアップ</string>
+    <string name="settings_auto_backup_title">カメラの新しい写真と動画を自動でアップロード</string>
+    <string name="settings_auto_backup_sub">DCIM/Camera の新しいアイテムを「Camera Backup」にバックアップします</string>
+    <string name="settings_wifi_only">Wi-Fi 接続時のみ</string>
+    <string name="settings_ai_section">Ghost AI（端末内）</string>
+    <string name="settings_ai_url_label">AI モデルの直接 URL（.task）</string>
+    <string name="settings_how_it_works">仕組み</string>
+    <string name="settings_how_it_works_body">• すべてのファイルは、Telegram の容量無制限*のクラウド上にあるあなたの保存済みメッセージに保存されます（*Telegram の制限が適用されます）。\n• 動画や音声は、ダウンロードの完了を待たずに YouTube のようにすぐ再生できます。\n• 一時的なストリーミング キャッシュには上限があり、自動的に削除されるため、ストレージがいっぱいになることはありません。\n• フォルダ、並び順、プレイリスト、ブックマーク、スターは「ghostdrive-index」に保存されます。\n• オフライン AI アシスタントは完全に端末内で動作し、データが端末の外に送信されることはありません。</string>
+    <string name="settings_logout">ログアウト</string>
+
+    <string name="ai_title">Ghost AI（オフライン アシスタント）</string>
+    <string name="ai_download_prompt">AI モデルをダウンロード（約 550 MB）</string>
+    <string name="ai_download_desc">Ghost AI はスマートフォン上で完全にオフラインで動作します。ダウンロードは中断しても再開できます。</string>
+    <string name="ai_ask_hint">ドライブやアプリの使い方について質問…</string>
+
+    <!-- v2.3 video quality -->
+    <string name="rend_phase_download">元のファイルを取得中</string>
+    <string name="rend_err_login">Telegram にログインしていません</string>
+    <string name="rend_err_gone">動画が見つかりません</string>
+    <string name="rend_err_read">動画を読み込めませんでした</string>
+    <string name="action_edit">編集</string>
+    <string name="ai_writing">AI が入力中…</string>
+    <string name="ai_done">Ghost AI が返信しました</string>
+    <string name="ai_no_answer">回答を生成できませんでした。もう一度質問してください。</string>
+    <string name="edit_phase_waiting">編集の準備中</string>
+    <string name="edit_phase_editing">編集中</string>
+    <string name="edit_phase_model">モデルをダウンロード中</string>
+    <string name="edit_done_title">編集完了 ✓</string>
+    <string name="edit_done_text">%1$s をアップロード中（元のファイルは残ります）</string>
+    <string name="edit_failed_title">編集に失敗しました</string>
+    <string name="ai_new_chat">新しいチャット</string>
+    <string name="ai_history">チャット履歴</string>
+    <string name="ai_rename_chat">名前を変更</string>
+    <string name="ai_delete_chat">チャットを削除</string>
+    <string name="ai_model_fast">Light（1.6 GB・どの端末でも動作）</string>
+    <string name="ai_model_better">Smart（3.1 GB・RAM 6GB 以上・写真も認識）</string>
+    <string name="ai_confirm">はい、実行します</string>
+    <string name="settings_ai_fast_url">Light モデルの URL（空欄 = 内蔵）</string>
+    <string name="settings_ai_better_url">Smart モデルの URL（空欄 = 内蔵）</string>
+    <string name="editor_title_photo">写真を編集</string>
+    <string name="editor_title_video">動画を編集</string>
+    <string name="editor_save">新しいファイルとして保存</string>
+    <string name="editor_saving">保存中…</string>
+    <string name="editor_queued">バックグラウンドで開始しました — 「転送」で確認できます</string>
+    <string name="ai_more">もっと見る</string>
+    <string name="ai_show_all">すべて表示</string>
+    <string name="tamper_title">これは Ghost Drive の公式バージョンではありません</string>
+    <string name="tamper_body">このコピーは第三者によって改変、または再署名されています。公式アプリは Cloud Ghost の Instagram ページ（@offical_ghost_drive）からインストールしてください。データは安全です。</string>
+    <string name="tamper_close">閉じる</string>
+
+    <string name="settings_search">設定を検索</string>
+    <string name="set_sec_account">アカウント</string>
+    <string name="set_sec_appearance">表示</string>
+    <string name="set_sec_language">言語</string>
+    <string name="set_sec_ai">Ghost AI</string>
+    <string name="set_sec_player">Ghost Player</string>
+    <string name="set_sec_editing">編集</string>
+    <string name="set_sec_uploads">アップロードとダウンロード</string>
+    <string name="set_sec_storage">ストレージとキャッシュ</string>
+    <string name="set_sec_notifications">通知</string>
+    <string name="set_sec_privacy">プライバシーとアプリのロック</string>
+    <string name="set_sec_about">アプリについて</string>
+    <string name="set_app_language">アプリの言語</string>
+    <string name="set_no_results">一致する設定はありません</string>
+    <string name="set_app_locked">Ghost Drive はロックされています</string>
+    <string name="set_unlock">ロック解除</string>
+    <string name="set_wrong_pin">PIN が正しくありません</string>
+    <string name="set_lang_international">世界の言語</string>
+
+    <!-- v2.7.3 Show in Telegram -->
+    <string name="action_show_in_telegram">Telegram で表示</string>
+    <string name="action_private_link">リンクを共有</string>
+    <string name="tg_show_not_installed">Telegram アプリがインストールされていません</string>
+    <string name="tg_show_chat_only">保存済みメッセージを開きました（このファイルの位置には移動できませんでした）</string>
+    <string name="tg_show_still_uploading">このファイルはまだアップロード中のため、保存済みメッセージを開きました</string>
+    <string name="tg_show_not_ready">Telegram に接続中です。しばらくしてからもう一度お試しください</string>
+</resources>

@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ghost Drive</string>
+    <string name="login_tagline">Biến Tin nhắn đã lưu trên Telegram thành ổ đĩa đám mây Không giới hạn*</string>
+    <string name="login_connecting">Đang kết nối với Telegram…</string>
+    <string name="login_logging_out">Đang đăng xuất…</string>
+    <string name="login_step1_title">Bước 1 · API ID và API Hash</string>
+    <string name="login_step1_help">Thiết lập một lần:\n1. Nhấn nút bên dưới để mở my.telegram.org\n2. Nhập số điện thoại Telegram của bạn (kèm mã quốc gia) và mã được gửi đến ứng dụng Telegram\n3. Nhấn \"API development tools\"\n4. App title: GhostDrive · Short name: ghostdrive · Platform: Android → Create application\n5. Sao chép \"App api_id\" và \"App api_hash\" rồi dán vào đây</string>
+    <string name="login_open_my_tg">Mở my.telegram.org</string>
+    <string name="login_keys_note">Khóa của bạn được mã hóa và chỉ lưu trên điện thoại này. Tuyệt đối không chia sẻ cho bất kỳ ai.</string>
+    <string name="login_continue">Tiếp tục</string>
+    <string name="login_step2_title">Bước 2 · Số điện thoại Telegram</string>
+    <string name="login_step2_help">Nhập số điện thoại Telegram của bạn kèm mã quốc gia.</string>
+    <string name="login_send_code">Gửi mã</string>
+    <string name="login_step3_title">Bước 3 · Mã xác minh</string>
+    <string name="login_otp_via_app">Mã đăng nhập đã được gửi đến ứng dụng Telegram của bạn (trong cuộc trò chuyện \"Telegram\"), không phải qua SMS.</string>
+    <string name="login_otp_via_sms">Mã đăng nhập đã được gửi qua SMS đến %1$s.</string>
+    <string name="login_change_number">Đổi số</string>
+    <string name="login_verify">Xác minh</string>
+    <string name="login_2fa_title">Xác minh 2 bước</string>
+    <string name="login_2fa_help">Nhập mật khẩu xác minh 2 bước của Telegram.</string>
+    <string name="login_btn">Đăng nhập</string>
+    <string name="login_change_keys">Đổi API ID / Hash</string>
+    <string name="login_no_account_title">Không tìm thấy tài khoản</string>
+    <string name="login_no_account_body">Không có tài khoản Telegram nào cho số này. Vui lòng đăng ký trong ứng dụng Telegram chính thức trước.</string>
+
+    <string name="search_in_drive">Tìm trong Drive</string>
+    <string name="tab_home">Trang chủ</string>
+    <string name="tab_starred">Có gắn dấu sao</string>
+    <string name="tab_photos">Ảnh</string>
+    <string name="tab_files">Tệp</string>
+    <string name="fab_new">Mới</string>
+    <string name="recent_title">Gần đây</string>
+    <string name="my_drive">Drive của tôi</string>
+    <string name="storage_used_unlimited">Đã dùng: %1$s · Gần như không giới hạn*</string>
+    <string name="storage_limit_note">Dữ liệu được lưu trên Telegram, nơi không công bố giới hạn cố định; áp dụng quy định của Telegram. Mỗi tệp tối đa 2 GB (Telegram Premium: 4 GB).</string>
+    <string name="storage_files_sub">%1$d tệp · Tin nhắn đã lưu trên Telegram</string>
+    <string name="sync_running">Đang đồng bộ Tin nhắn đã lưu… %1$d tệp</string>
+    <string name="sync_error">Lỗi đồng bộ: %1$s</string>
+    <string name="retry">Thử lại</string>
+
+    <string name="empty_home_title">Drive trống</string>
+    <string name="empty_home_sub">Nhấn + Mới để tải tệp lên.\nTệp trong Tin nhắn đã lưu trên Telegram sẽ tự động hiển thị tại đây.</string>
+    <string name="empty_starred_title">Không có mục nào được gắn dấu sao</string>
+    <string name="empty_starred_sub">Dùng menu ⋮ trên tệp hoặc thư mục bất kỳ để gắn dấu sao</string>
+    <string name="empty_photos_title">Không có ảnh hoặc video</string>
+    <string name="empty_photos_sub">Ảnh và video từ Tin nhắn đã lưu sẽ hiển thị tại đây</string>
+    <string name="empty_folder_title">Thư mục trống</string>
+    <string name="empty_folder_sub">Nhấn + Mới để tải tệp lên hoặc tạo thư mục</string>
+    <string name="empty_search_title">Tìm trong Drive</string>
+    <string name="empty_search_sub">Nhập tên tệp hoặc chú thích</string>
+    <string name="empty_no_results">Không tìm thấy kết quả</string>
+
+    <string name="sort_date">Mới nhất trước</string>
+    <string name="sort_name">Tên</string>
+    <string name="sort_size">Lớn nhất trước</string>
+    <string name="sort_my_order">Thứ tự của tôi</string>
+    <string name="filter_all">Tất cả</string>
+    <string name="filter_photos">Ảnh</string>
+    <string name="filter_videos">Video</string>
+    <string name="filter_docs">Tài liệu</string>
+    <string name="filter_audio">Âm thanh</string>
+    <string name="filter_apps">Tệp APK</string>
+    <string name="filter_other">Khác</string>
+
+    <string name="action_open">Mở trong ứng dụng</string>
+    <string name="action_share">Chia sẻ</string>
+    <string name="action_download">Tải về Thư viện / Điện thoại</string>
+    <string name="action_star_add">Gắn dấu sao</string>
+    <string name="action_star_remove">Bỏ dấu sao</string>
+    <string name="action_rename">Đổi tên</string>
+    <string name="action_move">Di chuyển</string>
+    <string name="action_move_up">Di chuyển lên</string>
+    <string name="action_move_down">Di chuyển xuống</string>
+    <string name="action_details">Chi tiết</string>
+    <string name="action_delete">Xóa</string>
+
+    <string name="settings_title">Cài đặt</string>
+    <string name="settings_language">Ngôn ngữ</string>
+    <string name="lang_hinglish">Hinglish</string>
+    <string name="lang_english">English</string>
+    <string name="lang_hindi">हिंदी (Hindi)</string>
+    <string name="settings_theme">Giao diện</string>
+    <string name="theme_system">Theo hệ thống</string>
+    <string name="theme_light">Sáng</string>
+    <string name="theme_dark">Tối</string>
+    <string name="settings_stream_cache">Phát trực tuyến &amp; Bộ nhớ đệm</string>
+    <string name="settings_cache_status">Bộ nhớ đệm: %1$s · Xóa</string>
+    <string name="settings_cache_cap">Giới hạn bộ nhớ đệm khi phát: %1$d MB</string>
+    <string name="settings_auto_backup">Tự động sao lưu camera</string>
+    <string name="settings_auto_backup_title">Tự động tải lên ảnh &amp; video mới từ camera</string>
+    <string name="settings_auto_backup_sub">Mục mới trong DCIM/Camera được sao lưu vào \"Camera Backup\"</string>
+    <string name="settings_wifi_only">Chỉ qua Wi-Fi</string>
+    <string name="settings_ai_section">Ghost AI (trên thiết bị)</string>
+    <string name="settings_ai_url_label">URL trực tiếp của mô hình AI (.task)</string>
+    <string name="settings_how_it_works">Cách hoạt động</string>
+    <string name="settings_how_it_works_body">• Mọi tệp đều nằm trong Tin nhắn đã lưu trên đám mây không giới hạn* của Telegram (*áp dụng giới hạn của Telegram).\n• Video và âm thanh phát ngay như YouTube, không cần chờ tải xong.\n• Bộ nhớ đệm phát tạm thời có giới hạn và được dọn tự động nên bộ nhớ máy không bao giờ bị đầy.\n• Thư mục, thứ tự tùy chỉnh, danh sách phát, dấu trang và dấu sao được lưu trong \"ghostdrive-index\".\n• Trợ lý AI ngoại tuyến chạy hoàn toàn trên thiết bị — không dữ liệu nào rời khỏi điện thoại của bạn.</string>
+    <string name="settings_logout">Đăng xuất</string>
+
+    <string name="ai_title">Ghost AI (Trợ lý ngoại tuyến)</string>
+    <string name="ai_download_prompt">Tải mô hình AI (~550 MB)</string>
+    <string name="ai_download_desc">Ghost AI chạy hoàn toàn ngoại tuyến trên điện thoại của bạn. Có thể tải tiếp nếu bị gián đoạn.</string>
+    <string name="ai_ask_hint">Hỏi về Drive của bạn hoặc cách dùng ứng dụng…</string>
+
+    <!-- v2.3 video quality -->
+    <string name="rend_phase_download">Đang lấy bản gốc</string>
+    <string name="rend_err_login">Chưa đăng nhập Telegram</string>
+    <string name="rend_err_gone">Không tìm thấy video</string>
+    <string name="rend_err_read">Không đọc được video</string>
+    <string name="action_edit">Chỉnh sửa</string>
+    <string name="ai_writing">AI đang viết…</string>
+    <string name="ai_done">Ghost AI đã trả lời</string>
+    <string name="ai_no_answer">Không có câu trả lời — vui lòng hỏi lại.</string>
+    <string name="edit_phase_waiting">Đang chuẩn bị chỉnh sửa</string>
+    <string name="edit_phase_editing">Đang chỉnh sửa</string>
+    <string name="edit_phase_model">Đang tải mô hình</string>
+    <string name="edit_done_title">Đã chỉnh sửa xong ✓</string>
+    <string name="edit_done_text">Đang tải lên %1$s (vẫn giữ bản gốc)</string>
+    <string name="edit_failed_title">Chỉnh sửa thất bại</string>
+    <string name="ai_new_chat">Cuộc trò chuyện mới</string>
+    <string name="ai_history">Lịch sử trò chuyện</string>
+    <string name="ai_rename_chat">Đổi tên</string>
+    <string name="ai_delete_chat">Xóa cuộc trò chuyện</string>
+    <string name="ai_model_fast">Light (1.6 GB, mọi điện thoại)</string>
+    <string name="ai_model_better">Smart (3.1 GB, RAM 6GB+, hiểu được ảnh)</string>
+    <string name="ai_confirm">Đồng ý, thực hiện</string>
+    <string name="settings_ai_fast_url">URL mô hình Light (để trống = tích hợp sẵn)</string>
+    <string name="settings_ai_better_url">URL mô hình Smart (để trống = tích hợp sẵn)</string>
+    <string name="editor_title_photo">Chỉnh sửa ảnh</string>
+    <string name="editor_title_video">Chỉnh sửa video</string>
+    <string name="editor_save">Lưu thành tệp mới</string>
+    <string name="editor_saving">Đang lưu…</string>
+    <string name="editor_queued">Đã bắt đầu chạy nền — xem trong mục Truyền tệp</string>
+    <string name="ai_more">Thêm</string>
+    <string name="ai_show_all">Hiện tất cả</string>
+    <string name="tamper_title">Đây không phải bản chính thức của Ghost Drive</string>
+    <string name="tamper_body">Bản này đã bị người khác chỉnh sửa hoặc ký lại. Hãy cài ứng dụng chính thức từ trang Instagram Cloud Ghost (@offical_ghost_drive). Dữ liệu của bạn vẫn an toàn.</string>
+    <string name="tamper_close">Đóng</string>
+
+    <string name="settings_search">Tìm trong cài đặt</string>
+    <string name="set_sec_account">Tài khoản</string>
+    <string name="set_sec_appearance">Giao diện</string>
+    <string name="set_sec_language">Ngôn ngữ</string>
+    <string name="set_sec_ai">Ghost AI</string>
+    <string name="set_sec_player">Ghost Player</string>
+    <string name="set_sec_editing">Chỉnh sửa</string>
+    <string name="set_sec_uploads">Tải lên và tải xuống</string>
+    <string name="set_sec_storage">Bộ nhớ và bộ nhớ đệm</string>
+    <string name="set_sec_notifications">Thông báo</string>
+    <string name="set_sec_privacy">Quyền riêng tư và khóa ứng dụng</string>
+    <string name="set_sec_about">Giới thiệu</string>
+    <string name="set_app_language">Ngôn ngữ ứng dụng</string>
+    <string name="set_no_results">Không có cài đặt phù hợp</string>
+    <string name="set_app_locked">Ghost Drive đang bị khóa</string>
+    <string name="set_unlock">Mở khóa</string>
+    <string name="set_wrong_pin">Sai mã PIN</string>
+    <string name="set_lang_international">Quốc tế</string>
+
+    <!-- v2.7.3 Show in Telegram -->
+    <string name="action_show_in_telegram">Hiển thị trong Telegram</string>
+    <string name="action_private_link">Chia sẻ đường liên kết</string>
+    <string name="tg_show_not_installed">Chưa cài ứng dụng Telegram</string>
+    <string name="tg_show_chat_only">Đã mở Tin nhắn đã lưu (không thể chuyển đến đúng tệp này)</string>
+    <string name="tg_show_still_uploading">Tệp này vẫn đang tải lên, đã mở Tin nhắn đã lưu</string>
+    <string name="tg_show_not_ready">Telegram vẫn đang kết nối, hãy thử lại sau giây lát</string>
+</resources>

@@ -1,0 +1,16 @@
+{
+  "Saving offline": "ଅଫଲାଇନ୍ ପାଇଁ ସଞ୍ଚୟ ହେଉଛି",
+  "Separate app. Original Ghost Drive updates do not apply here.": "ଏହା ଏକ ଅଲଗା ଆପ୍। ମୂଳ Ghost Drive ର ଅପଡେଟ୍ ଏଠାରେ ଲାଗୁ ହୁଏ ନାହିଁ।",
+  "This file can't go to Ghost Drive": "ଏହି ଫାଇଲ୍ Ghost Drive ରେ ଅପଲୋଡ୍ ହୋଇପାରିବ ନାହିଁ",
+  "Upload to which folder?": "କେଉଁ ଫୋଲ୍ଡର୍‌ରେ ଅପଲୋଡ୍ କରିବେ?",
+  "Upload here": "ଏଠାରେ ଅପଲୋଡ୍ କରନ୍ତୁ",
+  "Couldn't read the file": "ଫାଇଲ୍‌ଟି ପଢ଼ି ହେଲା ନାହିଁ",
+  "Default API ID isn't working": "ଡିଫଲ୍ଟ API ID କାମ କରୁନାହିଁ",
+  "Telegram isn't letting Ghost Drive's built-in API ID work right now. You can use your own API ID, it takes 2 minutes:\n1. Open my.telegram.org and log in with your Telegram number\n2. Go to \"API development tools\" and create an app with any name\n3. Copy api_id and api_hash from there and enter them in the next step": "ଏବେ Telegram ରେ Ghost Drive ର ଇନବିଲ୍ଟ API ID କାମ କରୁନାହିଁ। ଆପଣ ନିଜର API ID ବ୍ୟବହାର କରିପାରିବେ। ଏଥିପାଇଁ ପ୍ରାୟ 2 ମିନିଟ୍ ଲାଗିବ:\n1. my.telegram.org ଖୋଲି ଆପଣଙ୍କ Telegram ନମ୍ବରରେ ଲଗ ଇନ୍ କରନ୍ତୁ\n2. \"API development tools\" କୁ ଯାଇ ଯେକୌଣସି ନାମରେ ଏକ ଆପ୍ ତିଆରି କରନ୍ତୁ\n3. ସେଠାରୁ api_id ଓ api_hash କପି କରି ପରବର୍ତ୍ତୀ ପଦକ୍ଷେପରେ ଦିଅନ୍ତୁ",
+  "Use my own API ID": "ମୋର ନିଜ API ID ବ୍ୟବହାର କରନ୍ତୁ",
+  "Save offline": "ଅଫଲାଇନ୍ ପାଇଁ ସଞ୍ଚୟ କରନ୍ତୁ",
+  "Save to Gallery": "ଗ୍ୟାଲେରୀରେ ସଞ୍ଚୟ କରନ୍ତୁ",
+  "Saving offline… it stays in Ghost Drive": "ଅଫଲାଇନ୍ ପାଇଁ ସଞ୍ଚୟ ହେଉଛି… ଏହା Ghost Drive ରେ ରହିବ",
+  "Saved offline · plays without internet (Offline list)": "ଅଫଲାଇନ୍ ପାଇଁ ସଞ୍ଚିତ ହେଲା · ଇଣ୍ଟରନେଟ୍ ବିନା ଚାଲିବ (ଅଫଲାଇନ୍ ତାଲିକା)",
+  "Opens in any browser. Anyone who has this browser link can download until it expires": "ଯେକୌଣସି ବ୍ରାଉଜର୍‌ରେ ଖୋଲିବ। ଯାହାଙ୍କ ପାଖରେ ଏହି ଲିଙ୍କ୍ ଅଛି, ଅବଧି ଶେଷ ହେବା ପର୍ଯ୍ୟନ୍ତ ସେ ଡାଉନଲୋଡ୍ କରିପାରିବେ"
+}
